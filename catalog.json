@@ -1,6 +1,93 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1,
-  "publishedAt": "2026-08-09T00:00:00.000Z",
-  "fonts": []
+  "catalogVersion": 1786274109266,
+  "publishedAt": "2026-08-09T11:15:09.266Z",
+  "fonts": [
+    {
+      "family": "GMarketSans",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansLight.woff",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "GMarketSans",
+      "category": "고딕",
+      "mood": "웹폰트 · 300/500/700",
+      "sourceUrl": "https://corp.gmarket.com/fonts/",
+      "downloadUrl": "https://corp.gmarket.com/fonts/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://corp.gmarket.com/fonts/",
+      "checkedAt": "2026-08-09"
+    },
+    {
+      "family": "Paperozi",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-1Thin.woff2",
+          "weight": 100,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-2ExtraLight.woff2",
+          "weight": 200,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-3Light.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-4Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-5Medium.woff2",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-6SemiBold.woff2",
+          "weight": 600,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-7Bold.woff2",
+          "weight": 700,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2",
+          "weight": 800,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-9Black.woff2",
+          "weight": 900,
+          "style": "normal"
+        }
+      ],
+      "displayName": "Paperozi",
+      "category": "고딕",
+      "mood": "웹폰트 · 100/200/300/400/500/600/700/800/900",
+      "sourceUrl": "https://freesentation.blog/paperlogyfont",
+      "downloadUrl": "https://freesentation.blog/paperlogyfont",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://freesentation.blog/paperlogyfont",
+      "checkedAt": "2026-08-09"
+    }
+  ]
 }
