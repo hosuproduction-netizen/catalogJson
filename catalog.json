@@ -1,8 +1,27 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1786274109266,
-  "publishedAt": "2026-08-09T11:15:09.266Z",
+  "catalogVersion": 1786276096736,
+  "publishedAt": "2026-08-09T11:48:16.736Z",
   "fonts": [
+    {
+      "family": "DearFromsol",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/Project-Noonnu/2607161334@griun-fromsol-rg/griun-fromsol-rg/Griun_Fromsol-Rg.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "DearFromsol",
+      "category": "고딕",
+      "mood": "웹폰트 · 400",
+      "sourceUrl": "https://www.griun.co.kr/fonts/fromsol",
+      "downloadUrl": "https://www.griun.co.kr/fonts/fromsol",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://www.griun.co.kr/fonts/fromsol",
+      "checkedAt": "2026-08-09",
+      "createdAt": "2026-08-09"
+    },
     {
       "family": "GMarketSans",
       "faces": [
@@ -29,7 +48,8 @@
       "downloadUrl": "https://corp.gmarket.com/fonts/",
       "licenseType": "OFL-1.1",
       "licenseUrl": "https://corp.gmarket.com/fonts/",
-      "checkedAt": "2026-08-09"
+      "checkedAt": "2026-08-09",
+      "createdAt": "2026-08-09"
     },
     {
       "family": "Paperozi",
@@ -87,7 +107,8 @@
       "downloadUrl": "https://freesentation.blog/paperlogyfont",
       "licenseType": "OFL-1.1",
       "licenseUrl": "https://freesentation.blog/paperlogyfont",
-      "checkedAt": "2026-08-09"
+      "checkedAt": "2026-08-09",
+      "createdAt": "2026-08-09"
     }
   ]
 }
