@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1786276096736,
-  "publishedAt": "2026-08-09T11:48:16.736Z",
+  "catalogVersion": 1786277468235,
+  "publishedAt": "2026-08-09T12:11:08.235Z",
   "fonts": [
     {
       "family": "DearFromsol",
@@ -12,42 +12,14 @@
           "style": "normal"
         }
       ],
-      "displayName": "DearFromsol",
+      "displayName": "그리운 프롬솔",
+      "creator": "그리운",
       "category": "고딕",
       "mood": "웹폰트 · 400",
       "sourceUrl": "https://www.griun.co.kr/fonts/fromsol",
       "downloadUrl": "https://www.griun.co.kr/fonts/fromsol",
       "licenseType": "OFL-1.1",
       "licenseUrl": "https://www.griun.co.kr/fonts/fromsol",
-      "checkedAt": "2026-08-09",
-      "createdAt": "2026-08-09"
-    },
-    {
-      "family": "GMarketSans",
-      "faces": [
-        {
-          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansLight.woff",
-          "weight": 300,
-          "style": "normal"
-        },
-        {
-          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff",
-          "weight": 500,
-          "style": "normal"
-        },
-        {
-          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff",
-          "weight": 700,
-          "style": "normal"
-        }
-      ],
-      "displayName": "GMarketSans",
-      "category": "고딕",
-      "mood": "웹폰트 · 300/500/700",
-      "sourceUrl": "https://corp.gmarket.com/fonts/",
-      "downloadUrl": "https://corp.gmarket.com/fonts/",
-      "licenseType": "OFL-1.1",
-      "licenseUrl": "https://corp.gmarket.com/fonts/",
       "checkedAt": "2026-08-09",
       "createdAt": "2026-08-09"
     },
@@ -100,13 +72,44 @@
           "style": "normal"
         }
       ],
-      "displayName": "Paperozi",
+      "displayName": "페이퍼로지",
+      "creator": "이주임 X 김도균",
       "category": "고딕",
       "mood": "웹폰트 · 100/200/300/400/500/600/700/800/900",
       "sourceUrl": "https://freesentation.blog/paperlogyfont",
       "downloadUrl": "https://freesentation.blog/paperlogyfont",
       "licenseType": "OFL-1.1",
       "licenseUrl": "https://freesentation.blog/paperlogyfont",
+      "checkedAt": "2026-08-09",
+      "createdAt": "2026-08-09"
+    },
+    {
+      "family": "GMarketSans",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansLight.woff",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "G마켓 산스",
+      "creator": "G마켓",
+      "category": "고딕",
+      "mood": "웹폰트 · 300/500/700",
+      "sourceUrl": "https://corp.gmarket.com/fonts/",
+      "downloadUrl": "https://corp.gmarket.com/fonts/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://corp.gmarket.com/fonts/",
       "checkedAt": "2026-08-09",
       "createdAt": "2026-08-09"
     }
