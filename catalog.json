@@ -1,8 +1,59 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1786277468235,
-  "publishedAt": "2026-08-09T12:11:08.235Z",
+  "catalogVersion": 1797405446786,
+  "publishedAt": "2026-12-16T07:17:26.786Z",
   "fonts": [
+    {
+      "family": "Galmuri11",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/galmuri11/69d7c631eb/Galmuri11-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/galmuri11/69d7c631eb/Galmuri11-Bold.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "갈무리11",
+      "creator": "Lee Minseo (quiple)",
+      "category": "제목",
+      "mood": "작은 게임기 화면 같은 픽셀체",
+      "tags": [
+        "레트로",
+        "독특한",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://galmuri.quiple.dev/",
+      "downloadUrl": "https://galmuri.quiple.dev/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://github.com/quiple/galmuri",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "Galmuri11"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/galmuri11/69d7c631eb/Galmuri11-Regular.ttf",
+            "postScript": "Galmuri11-Regular",
+            "bytes": 5376428,
+            "sha256": "e24256f42e43713d2ea086a1e1669d78b968f5b3cc547e5c157f0606ffa5def1"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/galmuri11/69d7c631eb/Galmuri11-Bold.ttf",
+            "postScript": "Galmuri11-Bold",
+            "bytes": 2613660,
+            "sha256": "45d901e379138dd91873af157640f60aa4cf6beaa885c3efd2a8c279e039a237"
+          }
+        ]
+      }
+    },
     {
       "family": "DearFromsol",
       "faces": [
@@ -14,14 +65,246 @@
       ],
       "displayName": "그리운 프롬솔",
       "creator": "그리운",
-      "category": "고딕",
+      "category": "손글씨",
       "mood": "웹폰트 · 400",
+      "tags": [],
       "sourceUrl": "https://www.griun.co.kr/fonts/fromsol",
       "downloadUrl": "https://www.griun.co.kr/fonts/fromsol",
-      "licenseType": "OFL-1.1",
+      "licenseType": "FREE",
       "licenseUrl": "https://www.griun.co.kr/fonts/fromsol",
       "checkedAt": "2026-08-09",
       "createdAt": "2026-08-09"
+    },
+    {
+      "family": "LevelUp",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/levelup/f237b317f3/LevelUp-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/levelup/f237b317f3/LevelUp-SemiBold.woff2",
+          "weight": 600,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/levelup/f237b317f3/LevelUp-Bold.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "레벨업",
+      "creator": "Hada Type Foundry",
+      "category": "제목",
+      "mood": "획 끝을 비스듬히 자른 강한 제목체",
+      "tags": [
+        "두꺼운",
+        "독특한",
+        "예능"
+      ],
+      "sourceUrl": "https://hada-type.com/levelup",
+      "downloadUrl": "https://hada-type.com/levelup",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://github.com/hada0127/hada-type",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "레벨업",
+          "LevelUp"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/levelup/f237b317f3/LevelUp-Regular.ttf",
+            "postScript": "LevelUp-Regular",
+            "bytes": 2797284,
+            "sha256": "f95624029c77408e52edc3e25434175d5b46edd4db1a0228ae8479f04a685b93"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/levelup/f237b317f3/LevelUp-SemiBold.ttf",
+            "postScript": "LevelUp-SemiBold",
+            "bytes": 2781504,
+            "sha256": "d8f2c1f1a122d175433ca0e0e7d796deeed7feb9aeb16fb5f0285738d0dd425c"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/levelup/f237b317f3/LevelUp-Bold.ttf",
+            "postScript": "LevelUp-Bold",
+            "bytes": 2760872,
+            "sha256": "7bf8df9f72997048521e6c5ae5e695a0dbcb2f82bfca665e4c4321eb86a41672"
+          }
+        ]
+      }
+    },
+    {
+      "family": "SUIT",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-Thin.ttf",
+          "weight": 100,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-ExtraLight.ttf",
+          "weight": 200,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-Light.ttf",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-Regular.ttf",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-Medium.ttf",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-SemiBold.ttf",
+          "weight": 600,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-Bold.ttf",
+          "weight": 700,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-ExtraBold.ttf",
+          "weight": 800,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-Heavy.ttf",
+          "weight": 900,
+          "style": "normal"
+        }
+      ],
+      "displayName": "수트",
+      "creator": "SUNN",
+      "category": "고딕",
+      "mood": "폭이 고르고 세련된 고딕",
+      "tags": [
+        "깔끔한",
+        "고급스러운",
+        "광고",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://sun.fo/suit/",
+      "downloadUrl": "https://sun.fo/suit/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://github.com/sun-typeface/SUIT/blob/main/LICENSE",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "SUIT"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-Thin.ttf",
+            "postScript": "SUIT-Thin",
+            "bytes": 604912,
+            "sha256": "c72d5ae2ac8bbe89eab79d82218d47f5474a9c0b3261ac439080d13064c19766"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-ExtraLight.ttf",
+            "postScript": "SUIT-ExtraLight",
+            "bytes": 600984,
+            "sha256": "905a952a6121fb3b9979c28ad245c23f24fe3fdc700ad9329b32ba40a91c4ec4"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-Light.ttf",
+            "postScript": "SUIT-Light",
+            "bytes": 598200,
+            "sha256": "15626037d575857c10fb189cd7f12a81fb80821aa3fd823c5985aab67a9255cf"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-Regular.ttf",
+            "postScript": "SUIT-Regular",
+            "bytes": 594324,
+            "sha256": "88c94c990b9996c558666ef07c11664ab177c3be191e2846950b48f245d02274"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-Medium.ttf",
+            "postScript": "SUIT-Medium",
+            "bytes": 592832,
+            "sha256": "06be0060927642883b9027b275744fc8234826e6563015ebe3324f3802ae005f"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-SemiBold.ttf",
+            "postScript": "SUIT-SemiBold",
+            "bytes": 591696,
+            "sha256": "8d202e0341b9426b653c1b3d36b2c0d1f4b482a7dfa83baaccf84d355d688fbd"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-Bold.ttf",
+            "postScript": "SUIT-Bold",
+            "bytes": 589892,
+            "sha256": "e9b000dcc7a21bc82289fa7d159119ed6dbae621fabdb2553a104394a208e23d"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-ExtraBold.ttf",
+            "postScript": "SUIT-ExtraBold",
+            "bytes": 586272,
+            "sha256": "4603d335820213dd248c545c2f5d54041d047022039932e6133a9032027e3862"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/suit/113100eb04/SUIT-Heavy.ttf",
+            "postScript": "SUIT-Heavy",
+            "bytes": 583792,
+            "sha256": "9dbd449ccaeb26bc154d66fa6a8d8a9089a00abdf4f556707031c710ab1b46f9"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Dancing Peoples",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/dancing-peoples/6b7e945d1f/DancingPeoples-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "춤추는사람들",
+      "creator": "Hada Type Foundry",
+      "category": "제목",
+      "mood": "획이 통통하고 끝이 둥근 제목체",
+      "tags": [
+        "둥근",
+        "독특한",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://hada-type.com/dancing-peoples",
+      "downloadUrl": "https://hada-type.com/dancing-peoples",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://github.com/hada0127/hada-type",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "춤추는사람들",
+          "Dancing Peoples"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/dancing-peoples/6b7e945d1f/DancingPeoples-Regular.ttf",
+            "postScript": "DancingPeoples-Regular",
+            "bytes": 12166020,
+            "sha256": "81b7124f4826548cc3fecacd5a41970b0938cca9097b35aa38a8777923920336"
+          }
+        ]
+      }
     },
     {
       "family": "Paperozi",
@@ -76,12 +359,140 @@
       "creator": "이주임 X 김도균",
       "category": "고딕",
       "mood": "웹폰트 · 100/200/300/400/500/600/700/800/900",
+      "tags": [],
       "sourceUrl": "https://freesentation.blog/paperlogyfont",
       "downloadUrl": "https://freesentation.blog/paperlogyfont",
       "licenseType": "OFL-1.1",
       "licenseUrl": "https://freesentation.blog/paperlogyfont",
       "checkedAt": "2026-08-09",
       "createdAt": "2026-08-09"
+    },
+    {
+      "family": "Pretendard",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-Thin.woff2",
+          "weight": 100,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-ExtraLight.woff2",
+          "weight": 200,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-Light.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-Medium.woff2",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-SemiBold.woff2",
+          "weight": 600,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-Bold.woff2",
+          "weight": 700,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-ExtraBold.woff2",
+          "weight": 800,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-Black.woff2",
+          "weight": 900,
+          "style": "normal"
+        }
+      ],
+      "displayName": "프리텐다드",
+      "creator": "길형진",
+      "category": "고딕",
+      "mood": "군더더기 없이 또렷한 기본 고딕",
+      "tags": [
+        "깔끔한",
+        "광고",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://github.com/orioncactus/pretendard",
+      "downloadUrl": "https://github.com/orioncactus/pretendard",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://github.com/orioncactus/pretendard/blob/main/LICENSE",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "Pretendard"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-Thin.otf",
+            "postScript": "Pretendard-Thin",
+            "bytes": 1487484,
+            "sha256": "635354dcdcc133318be74f9a83cb59d29652c56d463bcd34e20a8cd6e01f3af9"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-ExtraLight.otf",
+            "postScript": "Pretendard-ExtraLight",
+            "bytes": 1544180,
+            "sha256": "e2837078f57079de2742e83c394a70b8a80b9662bc8ff4e96e7b791d6bd7cdbb"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-Light.otf",
+            "postScript": "Pretendard-Light",
+            "bytes": 1599968,
+            "sha256": "51418ee96ef96e9059db88d7da82f24fada1f4aca70d5157c878ea6b460dd343"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-Regular.otf",
+            "postScript": "Pretendard-Regular",
+            "bytes": 1574352,
+            "sha256": "3ffbacde6ab8411f1d2db54bb9b1f0b3ee2a738932033722cf0388c06aed1c93"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-Medium.otf",
+            "postScript": "Pretendard-Medium",
+            "bytes": 1584068,
+            "sha256": "d39e50e4bb52b4993b6a4eeb821a171254745bd824446af01e1f616b89fface0"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-SemiBold.otf",
+            "postScript": "Pretendard-SemiBold",
+            "bytes": 1583704,
+            "sha256": "c89bc43027dc7cde5726e96223376f8eec09302b2fc1f8147fd5b57cfc376118"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-Bold.otf",
+            "postScript": "Pretendard-Bold",
+            "bytes": 1576660,
+            "sha256": "2e91915fab54df71cc9598ebf608b2bdb54c6fe3c066ac61dff0bc44fca71cc7"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-ExtraBold.otf",
+            "postScript": "Pretendard-ExtraBold",
+            "bytes": 1568512,
+            "sha256": "c35fe941b7568d52a96010561540e47f9d3948dfde66ba25bc1908233e0a40cd"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pretendard/1fe4e0ea14/Pretendard-Black.otf",
+            "postScript": "Pretendard-Black",
+            "bytes": 1559552,
+            "sha256": "94628b0bcea8936b6e5c30d98d685eb9bbaffb0fe2ed255542ecc656c248e021"
+          }
+        ]
+      }
     },
     {
       "family": "GMarketSans",
@@ -106,12 +517,54 @@
       "creator": "G마켓",
       "category": "고딕",
       "mood": "웹폰트 · 300/500/700",
+      "tags": [],
       "sourceUrl": "https://corp.gmarket.com/fonts/",
       "downloadUrl": "https://corp.gmarket.com/fonts/",
       "licenseType": "OFL-1.1",
       "licenseUrl": "https://corp.gmarket.com/fonts/",
       "checkedAt": "2026-08-09",
       "createdAt": "2026-08-09"
+    },
+    {
+      "family": "NeoDunggeunmo",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/neodunggeunmo/823db1a790/NeoDunggeunmo-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "Neo둥근모",
+      "creator": "Eunbin Jeong (Dalgona)",
+      "category": "제목",
+      "mood": "옛날 컴퓨터 화면 느낌의 픽셀체",
+      "tags": [
+        "레트로",
+        "독특한",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://github.com/neodgm/neodgm",
+      "downloadUrl": "https://github.com/neodgm/neodgm",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://github.com/neodgm/neodgm",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "Neo둥근모",
+          "NeoDunggeunmo"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/neodunggeunmo/823db1a790/NeoDunggeunmo-Regular.ttf",
+            "postScript": "NeoDunggeunmo-Regular",
+            "bytes": 651044,
+            "sha256": "77305267996073aae07bad9313dad2e306a4128e55bfafbed4c41558fee57b4d"
+          }
+        ]
+      }
     }
   ]
 }
