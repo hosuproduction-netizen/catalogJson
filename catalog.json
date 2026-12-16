@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1797415413791,
-  "publishedAt": "2026-12-16T10:03:33.791Z",
+  "catalogVersion": 1797431124368,
+  "publishedAt": "2026-12-16T14:25:24.000Z",
   "fonts": [
     {
       "family": "Galmuri11",
@@ -3558,6 +3558,2098 @@
           }
         ]
       }
+    },
+    {
+      "family": "IMHyemin",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2106@1.1/IM_Hyemin-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2106@1.1/IM_Hyemin-Bold.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "IM혜민체",
+      "creator": "iM뱅크(DGB대구은행)",
+      "category": "손글씨",
+      "mood": "또박또박 눌러쓴 손글씨",
+      "tags": [
+        "귀여운",
+        "감성적인",
+        "브이로그",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/686",
+      "downloadUrl": "https://noonnu.cc/font_page/686",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/686",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "OkDanDan",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2508-2@1.0/OkDanDan-Bold.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "Ok단단체",
+      "creator": "옥티콘",
+      "category": "제목",
+      "mood": "단단하게 눌러쓴 글씨",
+      "tags": [
+        "귀여운",
+        "장난스러운",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1664",
+      "downloadUrl": "https://noonnu.cc/font_page/1664",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1664",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "GeekbleMalang2",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/GeekbleMalang2WOFF2.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "긱블 말랑이체",
+      "creator": "긱블",
+      "category": "제목",
+      "mood": "말랑하고 도톰한 제목체",
+      "tags": [
+        "두꺼운",
+        "귀여운",
+        "둥근",
+        "예능"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1113",
+      "downloadUrl": "https://noonnu.cc/font_page/1113",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1113",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "neurimboGothic",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2304-01@1.0/neurimboGothicRegular.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "느림보고딕",
+      "creator": "공식 페이지 참고",
+      "category": "제목",
+      "mood": "옆으로 넓고 느긋한 고딕",
+      "tags": [
+        "독특한",
+        "두꺼운",
+        "레트로",
+        "광고"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1135",
+      "downloadUrl": "https://noonnu.cc/font_page/1135",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1135",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "RiaSans",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2410-1@1.0/RiaSans-ExtraBold.woff2",
+          "weight": 800,
+          "style": "normal"
+        }
+      ],
+      "displayName": "리아체",
+      "creator": "롯데GRS",
+      "category": "제목",
+      "mood": "묵직하고 네모난 제목체",
+      "tags": [
+        "두꺼운",
+        "독특한",
+        "광고",
+        "예능"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1510",
+      "downloadUrl": "https://noonnu.cc/font_page/1510",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1510",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "SunBatang",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_eight@1.0/SunBatang-Light.woff",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_eight@1.0/SunBatang-Medium.woff",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_eight@1.0/SunBatang-Bold.woff",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "순바탕",
+      "creator": "공식 페이지 참고",
+      "category": "명조",
+      "mood": "단정한 본문 바탕체",
+      "tags": [
+        "깔끔한",
+        "감성적인",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/289",
+      "downloadUrl": "https://noonnu.cc/font_page/289",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/289",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "SSRONETHandwritten",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2402_1@1.0/SSRONETHandwritten.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "스스로넷 손글씨체",
+      "creator": "서울시립청소년미디어센터 스스로넷",
+      "category": "손글씨",
+      "mood": "가볍게 쓴 학생 손글씨",
+      "tags": [
+        "귀여운",
+        "감성적인",
+        "브이로그"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1342",
+      "downloadUrl": "https://noonnu.cc/font_page/1342",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1342",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "ShillaCulture",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2206-02@1.0/Shilla_CultureM-Medium.woff2",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2206-02@1.0/Shilla_CultureB-Bold.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "신라문화체",
+      "creator": "경주시",
+      "category": "손글씨",
+      "mood": "힘 있게 흐르는 붓글씨",
+      "tags": [
+        "붓글씨",
+        "고급스러운",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/952",
+      "downloadUrl": "https://noonnu.cc/font_page/952",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/952",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "Arita-buri",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_one@1.0/Arita-buri-SemiBold.woff",
+          "weight": 600,
+          "style": "normal"
+        }
+      ],
+      "displayName": "아리따부리",
+      "creator": "아모레퍼시픽",
+      "category": "명조",
+      "mood": "곧고 우아한 명조",
+      "tags": [
+        "고급스러운",
+        "깔끔한",
+        "감성적인",
+        "광고"
+      ],
+      "sourceUrl": "https://www.apgroup.com/int/ko/about-us/visual-identity/arita-typeface/arita-typeface.html",
+      "downloadUrl": "https://www.apgroup.com/int/ko/about-us/visual-identity/arita-typeface/arita-typeface.html",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/16",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "YESMyoungjo",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_13@1.0/YESMyoungjo-Regular.woff",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_13@1.0/YESMyoungjo-Bold.woff",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "예스 명조",
+      "creator": "예스24",
+      "category": "명조",
+      "mood": "또렷하고 힘 있는 명조",
+      "tags": [
+        "깔끔한",
+        "고급스러운",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/406",
+      "downloadUrl": "https://noonnu.cc/font_page/406",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/406",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "omyu_pretty",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2304-01@1.0/omyu_pretty.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "오뮤 다예쁨체",
+      "creator": "오뮤 다이어리 · 보이저엑스",
+      "category": "손글씨",
+      "mood": "동글동글 다정한 손글씨",
+      "tags": [
+        "귀여운",
+        "둥근",
+        "감성적인",
+        "브이로그"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1136",
+      "downloadUrl": "https://noonnu.cc/font_page/1136",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1136",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "JSArirang",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.0/JSArirang-RegularA1.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "정선아리랑체",
+      "creator": "정선군",
+      "category": "손글씨",
+      "mood": "꺾임이 살아 있는 붓글씨",
+      "tags": [
+        "붓글씨",
+        "독특한",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/372",
+      "downloadUrl": "https://noonnu.cc/font_page/372",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/372",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "RFjunwooo",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2601-4@1.1/RFjunwooo.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "대충쓴준우체",
+      "creator": "리얼폰트",
+      "category": "손글씨",
+      "mood": "일부러 삐뚤빼뚤 쓴 글씨",
+      "tags": [
+        "장난스러운",
+        "독특한",
+        "예능",
+        "공포"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1765",
+      "downloadUrl": "https://noonnu.cc/font_page/1765",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1765",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "Manse",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.1/Manse.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "윤초록우산어린이 만세",
+      "creator": "초록우산어린이재단",
+      "category": "손글씨",
+      "mood": "힘차게 내려쓴 붓글씨",
+      "tags": [
+        "붓글씨",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1431",
+      "downloadUrl": "https://noonnu.cc/font_page/1431",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1431",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "ChosunCentennial",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2206-02@1.0/ChosunCentennial.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "조선100년체",
+      "creator": "조선일보",
+      "category": "손글씨",
+      "mood": "옛 신문 제목 같은 붓글씨",
+      "tags": [
+        "붓글씨",
+        "레트로",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://event.chosun.com/100/100font.html",
+      "downloadUrl": "https://event.chosun.com/100/100font.html",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/937",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "ChosunGu",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@1.0/ChosunGu.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "조선굴림체",
+      "creator": "조선일보",
+      "category": "고딕",
+      "mood": "가늘고 둥근 옛 굴림체",
+      "tags": [
+        "둥근",
+        "레트로",
+        "깔끔한",
+        "다큐"
+      ],
+      "sourceUrl": "https://event.chosun.com/100/100font.html",
+      "downloadUrl": "https://event.chosun.com/100/100font.html",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/415",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "ChosunKm",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@1.0/ChosunKm.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "조선굵은명조",
+      "creator": "조선일보",
+      "category": "명조",
+      "mood": "신문 제목처럼 굵은 명조",
+      "tags": [
+        "고급스러운",
+        "레트로",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://event.chosun.com/100/100font.html",
+      "downloadUrl": "https://event.chosun.com/100/100font.html",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/411",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "ChosunGs",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@1.0/ChosunGs.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "조선궁서체",
+      "creator": "조선일보",
+      "category": "손글씨",
+      "mood": "반듯한 궁서체",
+      "tags": [
+        "붓글씨",
+        "고급스러운",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://event.chosun.com/100/100font.html",
+      "downloadUrl": "https://event.chosun.com/100/100font.html",
+      "licenseType": "FREE",
+      "licenseUrl": "https://event.chosun.com/100/100font.html",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "ChosunSm",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@1.1/ChosunSm.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "조선신명조",
+      "creator": "조선일보",
+      "category": "명조",
+      "mood": "신문 본문처럼 가는 명조",
+      "tags": [
+        "깔끔한",
+        "레트로",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://event.chosun.com/100/100font.html",
+      "downloadUrl": "https://event.chosun.com/100/100font.html",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/418",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "ChosunilboMyungjo",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_one@1.0/Chosunilbo_myungjo.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "조선일보명조체",
+      "creator": "조선일보",
+      "category": "명조",
+      "mood": "조선일보 본문 명조",
+      "tags": [
+        "깔끔한",
+        "레트로",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://event.chosun.com/100/100font.html",
+      "downloadUrl": "https://event.chosun.com/100/100font.html",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/63",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "PyeongChangPeace",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2206-02@1.0/PyeongChangPeace-Light.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2206-02@1.0/PyeongChangPeace-Bold.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "평창평화체",
+      "creator": "평창군",
+      "category": "제목",
+      "mood": "도장으로 찍은 듯 각진 제목체",
+      "tags": [
+        "두꺼운",
+        "독특한",
+        "광고",
+        "예능"
+      ],
+      "sourceUrl": "https://www.pc.go.kr/portal/intro/intro-summary/pcFont",
+      "downloadUrl": "https://www.pc.go.kr/portal/intro/intro-summary/pcFont",
+      "licenseType": "FREE",
+      "licenseUrl": "https://www.pc.go.kr/portal/intro/intro-summary/pcFont",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "HCRBatang",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2104@1.0/HANBatang.woff",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2104@1.0/HANBatangB.woff",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "함초롬바탕체",
+      "creator": "한글과컴퓨터",
+      "category": "명조",
+      "mood": "문서에서 익숙한 바탕체",
+      "tags": [
+        "깔끔한",
+        "교육·정보",
+        "다큐"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/654",
+      "downloadUrl": "https://noonnu.cc/font_page/654",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/654",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "HSBomBaram3.0",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10@1.1/HSBombaram3_Thin.woff",
+          "weight": 100,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10@1.1/HSBombaram3_Regular.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "HS봄바람체 3.0",
+      "creator": "토끼네활자공장",
+      "category": "손글씨",
+      "mood": "봄바람처럼 가벼운 붓맛",
+      "tags": [
+        "붓글씨",
+        "감성적인",
+        "독특한",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://blog.naver.com/hp0/222110675133",
+      "downloadUrl": "https://blog.naver.com/hp0/222110675133",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/466",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "HSHwalkongSerif",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2604-1@1.0/HSHwalkongSerif-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "HS활공명조",
+      "creator": "토끼네활자공장",
+      "category": "명조",
+      "mood": "활처럼 휘는 가는 명조",
+      "tags": [
+        "레트로",
+        "감성적인",
+        "독특한",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://blog.naver.com/hp0",
+      "downloadUrl": "https://blog.naver.com/hp0",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1802",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "KBLJump",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2601-5@1.0/KBLJump_RTTF.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2601-5@1.0/KBLJump_BTTF.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "KBL점프체",
+      "creator": "KBL",
+      "category": "제목",
+      "mood": "농구 점수판 같은 꽉 찬 제목체",
+      "tags": [
+        "두꺼운",
+        "독특한",
+        "예능",
+        "광고"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1762",
+      "downloadUrl": "https://noonnu.cc/font_page/1762",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1762",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "KBODiaGothic",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2304-2@1.0/KBO-Dia-Gothic_light.woff",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2304-2@1.0/KBO-Dia-Gothic_medium.woff",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2304-2@1.0/KBO-Dia-Gothic_bold.woff",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "KBO 다이아고딕체",
+      "creator": "KBO",
+      "category": "제목",
+      "mood": "야구 중계 느낌의 각진 고딕",
+      "tags": [
+        "두꺼운",
+        "깔끔한",
+        "예능",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://www.koreabaseball.com/Reference/etc/KboFont.aspx",
+      "downloadUrl": "https://www.koreabaseball.com/Reference/etc/KboFont.aspx",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1146",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "KCC-Ganpan",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302@1.0/KCC-Ganpan.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "KCC간판체",
+      "creator": "한국저작권위원회",
+      "category": "제목",
+      "mood": "손으로 쓴 간판 글씨",
+      "tags": [
+        "귀여운",
+        "두꺼운",
+        "레트로",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13333397&menuNo=200023",
+      "downloadUrl": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13333397&menuNo=200023",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13333397&menuNo=200023",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "SumunjangTitle",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2511-3@1.0/Sumunjang_TitleL.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2511-3@1.0/Sumunjang_TitleM.woff2",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2511-3@1.0/Sumunjang_TitleB.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "경복궁 수문장 제목체",
+      "creator": "국가유산진흥원",
+      "category": "명조",
+      "mood": "궁궐 현판 느낌의 명조",
+      "tags": [
+        "고급스러운",
+        "붓글씨",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1715",
+      "downloadUrl": "https://noonnu.cc/font_page/1715",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1715",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "KimjungchulMyungjo",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/KimjungchulMyungjo-Light.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/KimjungchulMyungjo-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/KimjungchulMyungjo-Bold.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "김정철명조",
+      "creator": "정림건축",
+      "category": "명조",
+      "mood": "차분하고 또렷한 명조",
+      "tags": [
+        "고급스러운",
+        "감성적인",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1117",
+      "downloadUrl": "https://noonnu.cc/font_page/1117",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1117",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "NEXONLv1Gothic",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@2.1/NEXON%20Lv1%20Gothic%20OTF%20Light.woff",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@2.1/NEXON%20Lv1%20Gothic%20OTF.woff",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@2.1/NEXON%20Lv1%20Gothic%20OTF%20Bold.woff",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "넥슨 Lv.1 고딕",
+      "creator": "넥슨",
+      "category": "고딕",
+      "mood": "게임에서 익숙한 둥근 고딕",
+      "tags": [
+        "깔끔한",
+        "둥근",
+        "예능",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://brand.nexon.com/ci-brand-guidelines/typeface",
+      "downloadUrl": "https://brand.nexon.com/ci-brand-guidelines/typeface",
+      "licenseType": "FREE",
+      "licenseUrl": "https://brand.nexon.com/ci-brand-guidelines/typeface",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "NEXONLv2Gothic",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@2.1/NEXON%20Lv2%20Gothic%20Light.woff",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@2.1/NEXON%20Lv2%20Gothic.woff",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@2.1/NEXON%20Lv2%20Gothic%20Bold.woff",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "넥슨 Lv.2 고딕",
+      "creator": "넥슨",
+      "category": "고딕",
+      "mood": "반듯하고 또렷한 고딕",
+      "tags": [
+        "깔끔한",
+        "교육·정보",
+        "광고"
+      ],
+      "sourceUrl": "https://brand.nexon.com/ci-brand-guidelines/typeface",
+      "downloadUrl": "https://brand.nexon.com/ci-brand-guidelines/typeface",
+      "licenseType": "FREE",
+      "licenseUrl": "https://brand.nexon.com/ci-brand-guidelines/typeface",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "Maplestory",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@2.1/MaplestoryOTFLight.woff",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@2.1/MaplestoryOTFBold.woff",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "넥슨 메이플스토리",
+      "creator": "넥슨",
+      "category": "제목",
+      "mood": "통통 튀는 게임 글씨",
+      "tags": [
+        "귀여운",
+        "두꺼운",
+        "장난스러운",
+        "예능"
+      ],
+      "sourceUrl": "https://brand.nexon.com/ci-brand-guidelines/typeface",
+      "downloadUrl": "https://brand.nexon.com/ci-brand-guidelines/typeface",
+      "licenseType": "FREE",
+      "licenseUrl": "https://brand.nexon.com/ci-brand-guidelines/typeface",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "NoonnuBasicGothic",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noon-2410@1.0/NoonnuBasicGothicRegular.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "눈누 기초고딕",
+      "creator": "눈누 · 토끼네활자공장",
+      "category": "고딕",
+      "mood": "기본에 충실한 고딕",
+      "tags": [
+        "깔끔한",
+        "교육·정보",
+        "광고"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1496",
+      "downloadUrl": "https://noonnu.cc/font_page/1496",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1496",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "DOSSaemmul",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_eight@1.0/DOSSaemmul.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "도스샘물",
+      "creator": "이담허",
+      "category": "제목",
+      "mood": "옛 컴퓨터 화면의 샘물체",
+      "tags": [
+        "레트로",
+        "독특한",
+        "예능"
+      ],
+      "sourceUrl": "https://github.com/hurss/fonts",
+      "downloadUrl": "https://github.com/hurss/fonts",
+      "licenseType": "FREE",
+      "licenseUrl": "https://github.com/hurss/fonts",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "DOSIyagi",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2304-2@1.0/DOSIyagiMedium.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "도스이야기",
+      "creator": "이담허",
+      "category": "제목",
+      "mood": "PC통신 시절 화면 글씨",
+      "tags": [
+        "레트로",
+        "독특한",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://github.com/hurss/fonts",
+      "downloadUrl": "https://github.com/hurss/fonts",
+      "licenseType": "FREE",
+      "licenseUrl": "https://github.com/hurss/fonts",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "DungGeunMo",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/DungGeunMo.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "둥근모꼴+ Fixedsys",
+      "creator": "김중태",
+      "category": "제목",
+      "mood": "옛 컴퓨터의 둥근 점 글씨",
+      "tags": [
+        "레트로",
+        "독특한",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/250",
+      "downloadUrl": "https://noonnu.cc/font_page/250",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/250",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "Ownglyph_meetme",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2402_1@1.0/Ownglyph_meetme-Rg.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "밑미 폰트",
+      "creator": "밑미 · 보이저엑스",
+      "category": "제목",
+      "mood": "도톰하게 눌러쓴 손글씨",
+      "tags": [
+        "귀여운",
+        "둥근",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1335",
+      "downloadUrl": "https://noonnu.cc/font_page/1335",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1335",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "MuseumClassic",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.0/%EA%B5%AD%EB%A6%BD%EB%B0%95%EB%AC%BC%EA%B4%80%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8%ED%81%B4%EB%9E%98%EC%8B%9DL.woff",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.0/%EA%B5%AD%EB%A6%BD%EB%B0%95%EB%AC%BC%EA%B4%80%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8%ED%81%B4%EB%9E%98%EC%8B%9DM.woff",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.0/%EA%B5%AD%EB%A6%BD%EB%B0%95%EB%AC%BC%EA%B4%80%EB%AC%B8%ED%99%94%EC%9E%AC%EB%8B%A8%ED%81%B4%EB%9E%98%EC%8B%9DB.woff",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "박물관문화재단클래식",
+      "creator": "국립박물관문화재단",
+      "category": "명조",
+      "mood": "유물 설명문 같은 고전 명조",
+      "tags": [
+        "고급스러운",
+        "붓글씨",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/326",
+      "downloadUrl": "https://noonnu.cc/font_page/326",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/326",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "BSMSmileLasik",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/Project-Noonnu/2611101345@bsmsmilelasik-regular/bsmsmilelasik-regular/BSMSmileLasik-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "밝은성모 스마일라식체",
+      "creator": "밝은성모안과",
+      "category": "제목",
+      "mood": "밝고 도톰한 제목체",
+      "tags": [
+        "두꺼운",
+        "귀여운",
+        "광고",
+        "예능"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/2012",
+      "downloadUrl": "https://noonnu.cc/font_page/2012",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/2012",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "SangSangRock",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.0/SangSangRockOTF.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "정묵바위체",
+      "creator": "상상토끼",
+      "category": "손글씨",
+      "mood": "바위에 새긴 듯한 붓글씨",
+      "tags": [
+        "붓글씨",
+        "독특한",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/395",
+      "downloadUrl": "https://noonnu.cc/font_page/395",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/395",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "twaysky",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_tway@1.0/twaysky.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "티웨이하늘체",
+      "creator": "티웨이항공",
+      "category": "제목",
+      "mood": "굵기 차이가 큰 세련된 제목체",
+      "tags": [
+        "고급스러운",
+        "독특한",
+        "광고"
+      ],
+      "sourceUrl": "https://www.twayair.com/app/serviceInfo/contents/1320",
+      "downloadUrl": "https://www.twayair.com/app/serviceInfo/contents/1320",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/651",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "KIMM",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2212@1.0/KIMM_Light.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2212@1.0/KIMM_Bold.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "한국기계연구원",
+      "creator": "한국기계연구원",
+      "category": "고딕",
+      "mood": "기계처럼 네모난 고딕",
+      "tags": [
+        "깔끔한",
+        "독특한",
+        "교육·정보",
+        "광고"
+      ],
+      "sourceUrl": "https://www.kimm.re.kr/webfont",
+      "downloadUrl": "https://www.kimm.re.kr/webfont",
+      "licenseType": "FREE",
+      "licenseUrl": "https://www.kimm.re.kr/webfont",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "KoPubWorldDotum",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2507-1@1.0/KoPubWorldDotumLight.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2507-1@1.0/KoPubWorldDotumMedium.woff2",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2507-1@1.0/KoPubWorldDotumBold.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "KoPub World 돋움",
+      "creator": "한국출판인회의",
+      "category": "고딕",
+      "mood": "책에 쓰는 반듯한 돋움",
+      "tags": [
+        "깔끔한",
+        "교육·정보",
+        "다큐"
+      ],
+      "sourceUrl": "https://www.kopus.org/biz-electronic-font2/",
+      "downloadUrl": "https://www.kopus.org/biz-electronic-font2/",
+      "licenseType": "FREE",
+      "licenseUrl": "https://www.kopus.org/biz-electronic-font2/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "KoPubDotum",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2507-1@1.0/KoPubDotumLight.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2507-1@1.0/KoPubDotumMedium.woff2",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2507-1@1.0/KoPubDotumBold.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "KoPub돋움",
+      "creator": "한국출판인회의",
+      "category": "고딕",
+      "mood": "책에 쓰는 담백한 돋움",
+      "tags": [
+        "깔끔한",
+        "교육·정보",
+        "다큐"
+      ],
+      "sourceUrl": "https://www.kopus.org/biz-electronic-font2/",
+      "downloadUrl": "https://www.kopus.org/biz-electronic-font2/",
+      "licenseType": "FREE",
+      "licenseUrl": "https://www.kopus.org/biz-electronic-font2/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "KoPubBatang",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2507-1@1.0/KoPubBatangLight.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2507-1@1.0/KoPubBatangMedium.woff2",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2507-1@1.0/KoPubBatangBold.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "KoPub바탕",
+      "creator": "한국출판인회의",
+      "category": "명조",
+      "mood": "책에 쓰는 편안한 바탕",
+      "tags": [
+        "깔끔한",
+        "감성적인",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://www.kopus.org/biz-electronic-font2/",
+      "downloadUrl": "https://www.kopus.org/biz-electronic-font2/",
+      "licenseType": "FREE",
+      "licenseUrl": "https://www.kopus.org/biz-electronic-font2/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "GhanaChoco",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-04@1.0/ghanachoco.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "가나초콜릿체",
+      "creator": "롯데웰푸드",
+      "category": "제목",
+      "mood": "초콜릿 포장 같은 장식 명조",
+      "tags": [
+        "레트로",
+        "고급스러운",
+        "독특한",
+        "광고"
+      ],
+      "sourceUrl": "https://www.lottewellfood.com/prcenter/gana",
+      "downloadUrl": "https://www.lottewellfood.com/prcenter/gana",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/408",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "GangwonEduSaeeum",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2201-2@1.0/GangwonEduSaeeum_OTFMediumA.woff",
+          "weight": 500,
+          "style": "normal"
+        }
+      ],
+      "displayName": "강원교육새음체",
+      "creator": "강원특별자치도교육청",
+      "category": "손글씨",
+      "mood": "가늘고 귀여운 학생 글씨",
+      "tags": [
+        "귀여운",
+        "감성적인",
+        "브이로그",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://blog.naver.com/happygwedu/221897547714",
+      "downloadUrl": "https://blog.naver.com/happygwedu/221897547714",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/806",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "GochangPansori",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/Project-Noonnu/2612032051@gochangpansori/gochangpansori/GochangPansori.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "고창판소리체",
+      "creator": "고창군",
+      "category": "손글씨",
+      "mood": "판소리 가락 같은 붓글씨",
+      "tags": [
+        "붓글씨",
+        "두꺼운",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/2070",
+      "downloadUrl": "https://noonnu.cc/font_page/2070",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/2070",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "GumiRomance",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2410-1@1.0/GumiRomanceTTF.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "낭만있구미체",
+      "creator": "구미시",
+      "category": "제목",
+      "mood": "획이 부드럽게 감기는 제목체",
+      "tags": [
+        "귀여운",
+        "두꺼운",
+        "감성적인",
+        "브이로그",
+        "광고"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1509",
+      "downloadUrl": "https://noonnu.cc/font_page/1509",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1509",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "TheJamsil",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/TheJamsil1Thin.woff2",
+          "weight": 100,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/TheJamsil2Light.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/TheJamsil3Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/TheJamsil4Medium.woff2",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/TheJamsil5Bold.woff2",
+          "weight": 700,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2302_01@1.0/TheJamsil6ExtraBold.woff2",
+          "weight": 800,
+          "style": "normal"
+        }
+      ],
+      "displayName": "더잠실체",
+      "creator": "롯데마트",
+      "category": "제목",
+      "mood": "도시적인 굵은 고딕",
+      "tags": [
+        "깔끔한",
+        "두꺼운",
+        "광고",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://company.lottemart.com/company/font_jamsil.asp",
+      "downloadUrl": "https://company.lottemart.com/company/font_jamsil.asp",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1127",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "Dokrip",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_twelve@1.1/Dokrip.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "독립체",
+      "creator": "공식 페이지 참고",
+      "category": "손글씨",
+      "mood": "굳센 붓글씨",
+      "tags": [
+        "붓글씨",
+        "고급스러운",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/338",
+      "downloadUrl": "https://noonnu.cc/font_page/338",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/338",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "LaundryGothic",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2403-2@1.0/TTLaundryGothicR.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2403-2@1.0/TTLaundryGothicB.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "런드리고딕",
+      "creator": "런드리고",
+      "category": "제목",
+      "mood": "둥글게 다듬은 제목 고딕",
+      "tags": [
+        "둥근",
+        "두꺼운",
+        "깔끔한",
+        "광고"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1359",
+      "downloadUrl": "https://noonnu.cc/font_page/1359",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1359",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "Recipekorea",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.0/Recipekorea.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "레코체",
+      "creator": "레시피코리아",
+      "category": "제목",
+      "mood": "묵직하고 친근한 제목체",
+      "tags": [
+        "두꺼운",
+        "귀여운",
+        "예능",
+        "광고"
+      ],
+      "sourceUrl": "https://recipekorea.com/bbs/board.php?bo_table=ld_0308&wr_id=2479",
+      "downloadUrl": "https://recipekorea.com/bbs/board.php?bo_table=ld_0308&wr_id=2479",
+      "licenseType": "FREE",
+      "licenseUrl": "https://recipekorea.com/bbs/board.php?bo_table=ld_0308&wr_id=2479",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "MapoFlowerIsland",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.0/MapoFlowerIslandA.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "마포꽃섬",
+      "creator": "마포구",
+      "category": "명조",
+      "mood": "꽃잎처럼 가는 명조",
+      "tags": [
+        "감성적인",
+        "고급스러운",
+        "영화·드라마",
+        "브이로그"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/381",
+      "downloadUrl": "https://noonnu.cc/font_page/381",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/381",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "Katuri",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_13@1.0/Katuri.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "엄마까투리체",
+      "creator": "안동시",
+      "category": "제목",
+      "mood": "동화책 같은 둥근 글씨",
+      "tags": [
+        "귀여운",
+        "둥근",
+        "두꺼운",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/397",
+      "downloadUrl": "https://noonnu.cc/font_page/397",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/397",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "S-CoreDream",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-1Thin.woff",
+          "weight": 100,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-2ExtraLight.woff",
+          "weight": 200,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-3Light.woff",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-4Regular.woff",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-5Medium.woff",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-6Bold.woff",
+          "weight": 600,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-7ExtraBold.woff",
+          "weight": 700,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-8Heavy.woff",
+          "weight": 800,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_six@1.2/S-CoreDream-9Black.woff",
+          "weight": 900,
+          "style": "normal"
+        }
+      ],
+      "displayName": "에스코어드림",
+      "creator": "에스코어",
+      "category": "고딕",
+      "mood": "굵기가 아홉 가지인 고딕",
+      "tags": [
+        "깔끔한",
+        "교육·정보",
+        "광고",
+        "다큐"
+      ],
+      "sourceUrl": "https://s-core.co.kr/company/font2/",
+      "downloadUrl": "https://s-core.co.kr/company/font2/",
+      "licenseType": "FREE",
+      "licenseUrl": "https://s-core.co.kr/company/font2/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "Jalnan",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_four@1.2/JalnanOTF00.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "여기어때 잘난체",
+      "creator": "여기어때",
+      "category": "제목",
+      "mood": "꽉 찬 예능 제목체",
+      "tags": [
+        "두꺼운",
+        "장난스러운",
+        "예능",
+        "광고"
+      ],
+      "sourceUrl": "https://gccompany.co.kr/font",
+      "downloadUrl": "https://gccompany.co.kr/font",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/115",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "Yeongwol",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2507-2@1.0/YeongwolTTF-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "영월체",
+      "creator": "영월군",
+      "category": "손글씨",
+      "mood": "흘려 쓴 시원한 붓글씨",
+      "tags": [
+        "붓글씨",
+        "독특한",
+        "감성적인",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1648",
+      "downloadUrl": "https://noonnu.cc/font_page/1648",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1648",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "OwnglyphEuiyeonChae",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2105@1.0/Uiyeun.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "온글잎 의연체",
+      "creator": "온글잎",
+      "category": "손글씨",
+      "mood": "아이가 쓴 것 같은 작은 글씨",
+      "tags": [
+        "귀여운",
+        "장난스러운",
+        "브이로그"
+      ],
+      "sourceUrl": "https://www.ownglyph.com/",
+      "downloadUrl": "https://www.ownglyph.com/",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/667",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "WAGURI",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2403@1.0/WAGURITTF.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "와구리체",
+      "creator": "구리시",
+      "category": "제목",
+      "mood": "통통한 개구리 같은 글씨",
+      "tags": [
+        "두꺼운",
+        "귀여운",
+        "예능",
+        "광고"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1353",
+      "downloadUrl": "https://noonnu.cc/font_page/1353",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1353",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "KIMWILDgag",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/2510-1@1.0/KIMWILDgag-Bold.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "와일드각",
+      "creator": "공식 페이지 참고",
+      "category": "제목",
+      "mood": "칼로 깎은 듯 거친 제목체",
+      "tags": [
+        "두꺼운",
+        "독특한",
+        "예능",
+        "공포"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1682",
+      "downloadUrl": "https://noonnu.cc/font_page/1682",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/1682",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "GongGothic",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10@1.0/GongGothicLight.woff",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10@1.0/GongGothicMedium.woff",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-10@1.0/GongGothicBold.woff",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "이사만루",
+      "creator": "공게임즈",
+      "category": "제목",
+      "mood": "야구 게임의 힘 있는 제목체",
+      "tags": [
+        "두꺼운",
+        "깔끔한",
+        "예능",
+        "광고"
+      ],
+      "sourceUrl": "https://www.gonggames.com/#firstPage/1",
+      "downloadUrl": "https://www.gonggames.com/#firstPage/1",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/463",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "LeeSeoyun",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2202-2@1.0/LeeSeoyun.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "이서윤체",
+      "creator": "흥국생명",
+      "category": "손글씨",
+      "mood": "천천히 또박또박 쓴 글씨",
+      "tags": [
+        "감성적인",
+        "깔끔한",
+        "브이로그"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/872",
+      "downloadUrl": "https://noonnu.cc/font_page/872",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/872",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "JejuMyeongjo",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/Project-Noonnu/2611021659@webfont-50/webfont-50/JejuMyeongjo-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "제주명조",
+      "creator": "제주특별자치도",
+      "category": "명조",
+      "mood": "돌담처럼 담담한 명조",
+      "tags": [
+        "감성적인",
+        "깔끔한",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://www.jeju.go.kr/jeju/symbol/font/infor.htm",
+      "downloadUrl": "https://www.jeju.go.kr/jeju/symbol/font/infor.htm",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/50",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "KOTRAHOPE",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2110@1.0/KOTRAHOPE.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "코트라 희망체",
+      "creator": "KOTRA",
+      "category": "제목",
+      "mood": "기운찬 손글씨",
+      "tags": [
+        "귀여운",
+        "두꺼운",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/767",
+      "downloadUrl": "https://noonnu.cc/font_page/767",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/767",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "CookieRun",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.0/CookieRun-Regular.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "쿠키런",
+      "creator": "데브시스터즈",
+      "category": "제목",
+      "mood": "달리는 쿠키 같은 글씨",
+      "tags": [
+        "귀여운",
+        "두꺼운",
+        "예능",
+        "광고"
+      ],
+      "sourceUrl": "https://www.cookierunfont.com/#section7",
+      "downloadUrl": "https://www.cookierunfont.com/#section7",
+      "licenseType": "FREE",
+      "licenseUrl": "https://noonnu.cc/font_page/364",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "TmoneyRoundWind",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-07@1.0/TmoneyRoundWindRegular.woff",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_20-07@1.0/TmoneyRoundWindExtraBold.woff",
+          "weight": 800,
+          "style": "normal"
+        }
+      ],
+      "displayName": "티머니 둥근바람",
+      "creator": "티머니",
+      "category": "고딕",
+      "mood": "둥글고 친절한 안내 글씨",
+      "tags": [
+        "둥근",
+        "깔끔한",
+        "교육·정보",
+        "브이로그"
+      ],
+      "sourceUrl": "https://www.tmoney.co.kr/aeb/cmnctn/ci/ci.dev",
+      "downloadUrl": "https://www.tmoney.co.kr/aeb/cmnctn/ci/ci.dev",
+      "licenseType": "FREE",
+      "licenseUrl": "https://www.tmoney.co.kr/aeb/cmnctn/ci/ci.dev",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "NanumBarunGothic",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/Project-Noonnu/2611021659@webfont-36/webfont-36/NanumBarunGothic.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_two@1.0/NanumBarunGothicBold.woff",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "나눔바른고딕",
+      "creator": "네이버",
+      "category": "고딕",
+      "mood": "화면에서 또렷한 고딕",
+      "tags": [
+        "깔끔한",
+        "교육·정보",
+        "광고",
+        "다큐"
+      ],
+      "sourceUrl": "https://hangeul.naver.com/font",
+      "downloadUrl": "https://hangeul.naver.com/font",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://hangeul.naver.com/font",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "NanumBarunpen",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_two@1.0/NanumBarunpen.woff",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "나눔바른펜",
+      "creator": "네이버",
+      "category": "손글씨",
+      "mood": "펜으로 반듯하게 쓴 글씨",
+      "tags": [
+        "감성적인",
+        "깔끔한",
+        "브이로그",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://hangeul.naver.com/font",
+      "downloadUrl": "https://hangeul.naver.com/font",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://hangeul.naver.com/font",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "NanumSquare",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/moonspam/NanumSquare@2.0/NanumSquareL.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/moonspam/NanumSquare@2.0/NanumSquareR.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/moonspam/NanumSquare@2.0/NanumSquareB.woff2",
+          "weight": 700,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/moonspam/NanumSquare@2.0/NanumSquareEB.woff2",
+          "weight": 800,
+          "style": "normal"
+        }
+      ],
+      "displayName": "나눔스퀘어",
+      "creator": "네이버",
+      "category": "고딕",
+      "mood": "반듯하고 네모난 고딕",
+      "tags": [
+        "깔끔한",
+        "교육·정보",
+        "광고"
+      ],
+      "sourceUrl": "https://campaign.naver.com/nanumsquare_neo/download/NaverNanumSquare.zip",
+      "downloadUrl": "https://campaign.naver.com/nanumsquare_neo/download/NaverNanumSquare.zip",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://campaign.naver.com/nanumsquare_neo/download/NaverNanumSquare.zip",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
+    },
+    {
+      "family": "ShinYareu",
+      "faces": [
+        {
+          "src": "https://cdn.jsdelivr.net/gh/Project-Noonnu/2611101345@r-2/r/%EC%8B%A0%EC%95%BC%EB%A5%B4%EC%B2%B4R.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://cdn.jsdelivr.net/gh/Project-Noonnu/2611101345@r-2/r/%EC%8B%A0%EC%95%BC%EB%A5%B4%EC%B2%B4B.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "신야르체",
+      "creator": "디셋",
+      "category": "명조",
+      "mood": "위아래로 길쭉한 바탕",
+      "tags": [
+        "독특한",
+        "장난스러운",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://bydisset.com",
+      "downloadUrl": "https://bydisset.com",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://bydisset.com",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16"
     }
   ]
 }
