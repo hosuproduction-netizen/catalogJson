@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1797406252644,
-  "publishedAt": "2026-12-16T07:30:52.644Z",
+  "catalogVersion": 1797411417182,
+  "publishedAt": "2026-12-16T08:56:57.182Z",
   "fonts": [
     {
       "family": "Galmuri11",
@@ -55,25 +55,159 @@
       }
     },
     {
-      "family": "DearFromsol",
+      "family": "Galmuri9",
       "faces": [
         {
-          "src": "https://cdn.jsdelivr.net/gh/Project-Noonnu/2607161334@griun-fromsol-rg/griun-fromsol-rg/Griun_Fromsol-Rg.woff2",
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/galmuri9/49ab49ca17/Galmuri9-Regular.woff2",
           "weight": 400,
           "style": "normal"
         }
       ],
-      "displayName": "그리운 프롬솔",
-      "creator": "그리운",
-      "category": "손글씨",
-      "mood": "웹폰트 · 400",
-      "tags": [],
-      "sourceUrl": "https://www.griun.co.kr/fonts/fromsol",
-      "downloadUrl": "https://www.griun.co.kr/fonts/fromsol",
-      "licenseType": "FREE",
-      "licenseUrl": "https://www.griun.co.kr/fonts/fromsol",
-      "checkedAt": "2026-08-09",
-      "createdAt": "2026-08-09"
+      "displayName": "갈무리9",
+      "creator": "Lee Minseo (quiple)",
+      "category": "제목",
+      "mood": "작고 또렷한 9픽셀 도트 글씨",
+      "tags": [
+        "레트로",
+        "독특한",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://galmuri.quiple.dev/",
+      "downloadUrl": "https://galmuri.quiple.dev/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://galmuri.quiple.dev/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "Galmuri9"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/galmuri9/49ab49ca17/Galmuri9-Regular.ttf",
+            "postScript": "Galmuri9-Regular",
+            "bytes": 4649144,
+            "sha256": "5cb68052ee0a15571747e91c20f145e24b51bb459c6cd58226fafee78d9c0b16"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Gamdasal",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/gamdasal/4f31b9408c/Gamdasal-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "감다살체",
+      "creator": "디셋",
+      "category": "고딕",
+      "mood": "좁고 가는 고딕",
+      "tags": [
+        "깔끔한",
+        "감성적인",
+        "브이로그",
+        "광고"
+      ],
+      "sourceUrl": "https://bydisset.com/",
+      "downloadUrl": "https://bydisset.com/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://bydisset.com/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "감다살체",
+          "Gamdasal"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/gamdasal/4f31b9408c/Gamdasal-Regular.ttf",
+            "postScript": "Gamdasal-Regular",
+            "bytes": 6802416,
+            "sha256": "62781c153a7963bd9083914a214fd463f4737617b9d553c416e2d5b347f7932f"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Kkakdugi Drafting",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/kkakdugi-drafting/104c8b3ee9/KkakdugiDrafting-ExtraLight.ttf",
+          "weight": 200,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/kkakdugi-drafting/104c8b3ee9/KkakdugiDrafting-Light.ttf",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/kkakdugi-drafting/104c8b3ee9/KkakdugiDrafting-Regular.ttf",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/kkakdugi-drafting/104c8b3ee9/KkakdugiDrafting-Bold.ttf",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "깍두기 도면체",
+      "creator": "역동감자",
+      "category": "고딕",
+      "mood": "도면에 적힌 듯 각진 글씨",
+      "tags": [
+        "레트로",
+        "독특한",
+        "다큐",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://github.com/dynamic-potato/kkakdugi-drafting",
+      "downloadUrl": "https://github.com/dynamic-potato/kkakdugi-drafting",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://github.com/dynamic-potato/kkakdugi-drafting",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "깍두기 도면체",
+          "Kkakdugi Drafting"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/kkakdugi-drafting/104c8b3ee9/KkakdugiDrafting-ExtraLight.ttf",
+            "postScript": "KkakdugiDrafting-ExtraLight",
+            "bytes": 3640076,
+            "sha256": "02b07efb6fb45cac5b245aee0f40fd2b2597212934bf2bc508c6f456b8284a5a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/kkakdugi-drafting/104c8b3ee9/KkakdugiDrafting-Light.ttf",
+            "postScript": "KkakdugiDrafting-Light",
+            "bytes": 4291048,
+            "sha256": "f04437da8c184ed7da7b73dab0f42dfad9dbb701bc99eab7a9e373f93150ae81"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/kkakdugi-drafting/104c8b3ee9/KkakdugiDrafting-Regular.ttf",
+            "postScript": "KkakdugiDrafting-Regular",
+            "bytes": 5309532,
+            "sha256": "49fdf453ba53e946626e030c1932eed246b0cd43e071a5a87c585e2294784279"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/kkakdugi-drafting/104c8b3ee9/KkakdugiDrafting-Bold.ttf",
+            "postScript": "KkakdugiDrafting-Bold",
+            "bytes": 5508032,
+            "sha256": "0f3d7a85d5ab8faedfffc35138379f6425f3ad28e577c7893a5a93b726a03154"
+          }
+        ]
+      }
     },
     {
       "family": "BM kkubulim",
@@ -276,6 +410,98 @@
       }
     },
     {
+      "family": "느좋체 B",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/b/d463c70d70/NeujotR-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/b/d463c70d70/NeujotB-Regular.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "느좋체",
+      "creator": "디셋",
+      "category": "고딕",
+      "mood": "좁고 길쭉한 고딕",
+      "tags": [
+        "깔끔한",
+        "브이로그",
+        "광고"
+      ],
+      "sourceUrl": "https://bydisset.com/",
+      "downloadUrl": "https://bydisset.com/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://bydisset.com/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "느좋체 R",
+          "느좋체 B"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/b/d463c70d70/NeujotR-Regular.ttf",
+            "postScript": "NeujotR-Regular",
+            "bytes": 2845196,
+            "sha256": "3d1ad2c3aac7dbbee3c2dc4949b1a2961e751af45b71aea2955c59d7a6dedf5d"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/b/d463c70d70/NeujotB-Regular.ttf",
+            "postScript": "NeujotB-Regular",
+            "bytes": 2770388,
+            "sha256": "ae2ec4076ac0fb1b753aee6ca121df95c03ec5337fc7509c853d7cfda6ebf2f7"
+          }
+        ]
+      }
+    },
+    {
+      "family": "DaLock Wide",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/dalock-wide/4bcdc68121/DaLockWide-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "다락 넓쩍체",
+      "creator": "세컨신드롬 · 미니창고 다락",
+      "category": "제목",
+      "mood": "옆으로 넓고 끝이 올라간 제목체",
+      "tags": [
+        "두꺼운",
+        "독특한",
+        "예능",
+        "광고"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/2071",
+      "downloadUrl": "https://noonnu.cc/font_page/2071",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://noonnu.cc/font_page/2071",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "다락 넓쩍체",
+          "DaLock Wide"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/dalock-wide/4bcdc68121/DaLockWide-Regular.ttf",
+            "postScript": "DaLockWide-Regular",
+            "bytes": 342128,
+            "sha256": "863dd2d18655ba0b6a11cea68eaaccea78715760a1d5e9ee4439351255735e5e"
+          }
+        ]
+      }
+    },
+    {
       "family": "DNF Bit Bit OTF",
       "faces": [
         {
@@ -370,6 +596,46 @@
       }
     },
     {
+      "family": "떡상체",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/font/1b4a9041d7/Tteoksang.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "떡상체",
+      "creator": "디셋",
+      "category": "제목",
+      "mood": "좁고 굵은 간판 같은 제목체",
+      "tags": [
+        "두꺼운",
+        "레트로",
+        "장난스러운",
+        "예능"
+      ],
+      "sourceUrl": "https://bydisset.com/",
+      "downloadUrl": "https://bydisset.com/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://bydisset.com/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "떡상체"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/font/1b4a9041d7/Tteoksang.ttf",
+            "postScript": "Tteoksang",
+            "bytes": 2196380,
+            "sha256": "52f75ec3474fdb70a93907466a54672ab4642b2ece2c98091933be7bf0710610"
+          }
+        ]
+      }
+    },
+    {
       "family": "LevelUp",
       "faces": [
         {
@@ -427,6 +693,48 @@
             "postScript": "LevelUp-Bold",
             "bytes": 2760872,
             "sha256": "7bf8df9f72997048521e6c5ae5e695a0dbcb2f82bfca665e4c4321eb86a41672"
+          }
+        ]
+      }
+    },
+    {
+      "family": "RIDIBatang",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/ridibatang/72fe9617e1/RIDIBatang.otf",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "리디바탕",
+      "creator": "리디 · 산돌",
+      "category": "명조",
+      "mood": "긴 글이 편하게 읽히는 명조",
+      "tags": [
+        "깔끔한",
+        "감성적인",
+        "브이로그",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://ridicorp.com/ridibatang/",
+      "downloadUrl": "https://ridicorp.com/ridibatang/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://ridicorp.com/ridibatang/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "리디바탕",
+          "RIDIBatang"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/ridibatang/72fe9617e1/RIDIBatang.otf",
+            "postScript": "RIDIBatang",
+            "bytes": 1453448,
+            "sha256": "f13a49c0815d254ac15e392953a0b056613dec08ceb378e54eeed14c4fda9a54"
           }
         ]
       }
@@ -513,6 +821,98 @@
             "postScript": "MaruBuri-Bold",
             "bytes": 3351940,
             "sha256": "13aa1058c135e8f0b2c41de4e5e7866b18f970a15db2b1a290227e52dc02aba8"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Mona12",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/mona12/3c3d260e5b/Mona12-Regular.otf",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/mona12/3c3d260e5b/Mona12-Bold.otf",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "모나12",
+      "creator": "Monad ABXY",
+      "category": "제목",
+      "mood": "또렷한 12픽셀 도트 글씨",
+      "tags": [
+        "레트로",
+        "독특한",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://github.com/MonadABXY/mona-font",
+      "downloadUrl": "https://github.com/MonadABXY/mona-font",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://github.com/MonadABXY/mona-font",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "모나12",
+          "Mona12"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/mona12/3c3d260e5b/Mona12-Regular.otf",
+            "postScript": "Mona12-Regular",
+            "bytes": 3883792,
+            "sha256": "68ffc8ca4609ab4b774c67745277ab6134b8b6e3d988bc1dc4fdba4f3222feb2"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/mona12/3c3d260e5b/Mona12-Bold.otf",
+            "postScript": "Mona12-Bold",
+            "bytes": 3964964,
+            "sha256": "41e122fddd49444a3c0b3d614296f37478f32ee4376647ebe0878aca0a80d83d"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Bithumb Gothic",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/bithumb-gothic/cebb3463d7/BithumbGothic-Original.otf",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "빗썸고딕",
+      "creator": "빗썸",
+      "category": "제목",
+      "mood": "기울어진 힘 있는 제목체",
+      "tags": [
+        "두꺼운",
+        "예능",
+        "광고"
+      ],
+      "sourceUrl": "https://bithumbcorp.com/ko/promotion/font.php",
+      "downloadUrl": "https://bithumbcorp.com/ko/promotion/font.php",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://bithumbcorp.com/ko/promotion/font.php",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "빗썸고딕",
+          "Bithumb Gothic"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/bithumb-gothic/cebb3463d7/BithumbGothic-Original.otf",
+            "postScript": "BithumbGothic-Original",
+            "bytes": 434100,
+            "sha256": "a91ecaf9d784c883dafb5f97a7fa6cd26e60a4ad306a406fa6605a8b9a93fd02"
           }
         ]
       }
@@ -646,6 +1046,123 @@
       }
     },
     {
+      "family": "Avocadong",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/avocadong/8e47503787/Avocadong-Light.ttf",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/avocadong/8e47503787/Avocadong-Regular.ttf",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "아보카동",
+      "creator": "페어 타입 파운드리 · 이희배",
+      "category": "제목",
+      "mood": "길쭉하고 말랑한 제목체",
+      "tags": [
+        "귀여운",
+        "레트로",
+        "독특한",
+        "브이로그",
+        "광고"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/2057",
+      "downloadUrl": "https://noonnu.cc/font_page/2057",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://noonnu.cc/font_page/2057",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "아보카동",
+          "Avocadong"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/avocadong/8e47503787/Avocadong-Light.ttf",
+            "postScript": "Avocadong-Light",
+            "bytes": 2764188,
+            "sha256": "567e836349929002611d19343975d469098377ba2e11f91b7f4305013508b9e7"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/avocadong/8e47503787/Avocadong-Regular.ttf",
+            "postScript": "Avocadong-Regular",
+            "bytes": 3364396,
+            "sha256": "cac9c2ec969addce81fe88f970f1c53266752e91e7a5fa29f3a02cb7768ebdbf"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Asta Sans",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/asta-sans/d3cfc33713/AstaSans-Light.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/asta-sans/d3cfc33713/AstaSans-Light.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/asta-sans/d3cfc33713/AstaSans-Light.woff2",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/asta-sans/d3cfc33713/AstaSans-Light.woff2",
+          "weight": 600,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/asta-sans/d3cfc33713/AstaSans-Light.woff2",
+          "weight": 700,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/asta-sans/d3cfc33713/AstaSans-Light.woff2",
+          "weight": 800,
+          "style": "normal"
+        }
+      ],
+      "displayName": "아스타 산스",
+      "creator": "42dot",
+      "category": "고딕",
+      "mood": "화면에서 또렷한 현대적인 고딕",
+      "tags": [
+        "깔끔한",
+        "다큐",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://fonts.google.com/specimen/Asta+Sans",
+      "downloadUrl": "https://fonts.google.com/specimen/Asta+Sans",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://fonts.google.com/specimen/Asta+Sans",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "Asta Sans"
+        ],
+        "variable": true,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/asta-sans/d3cfc33713/AstaSans-Light.ttf",
+            "postScript": "AstaSans-Light",
+            "bytes": 5771772,
+            "sha256": "f68410bf7d04deb992097758640145c72ddcf234070794237fc4994e18991c33"
+          }
+        ]
+      }
+    },
+    {
       "family": "Hakgyoansim Allimjang OTF",
       "faces": [
         {
@@ -693,6 +1210,332 @@
             "postScript": "HakgyoansimAllimjangOTF-B",
             "bytes": 734884,
             "sha256": "ae77221aea041b4b10d10f3781eba021bf9bab3a32773a4840a6f1b1bd7a2e66"
+          }
+        ]
+      }
+    },
+    {
+      "family": "야르체 B",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/b/c7e9e0aa46/YareuR-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/b/c7e9e0aa46/YareuB-Regular.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "야르체",
+      "creator": "디셋",
+      "category": "명조",
+      "mood": "좁고 길쭉한 명조",
+      "tags": [
+        "감성적인",
+        "고급스러운",
+        "브이로그",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://bydisset.com/",
+      "downloadUrl": "https://bydisset.com/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://bydisset.com/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "야르체 R",
+          "야르체 B"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/b/c7e9e0aa46/YareuR-Regular.ttf",
+            "postScript": "YareuR-Regular",
+            "bytes": 5800996,
+            "sha256": "118d31e2ae0cb7b14e861bd2bea7914c99d151939f0db5271b282c8c1a3ca56e"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/b/c7e9e0aa46/YareuB-Regular.ttf",
+            "postScript": "YareuB-Regular",
+            "bytes": 6047284,
+            "sha256": "f7b3277e01940e92ec6b259f0cbfc9f74472c75feb98c9aba91d2c88e176bf54"
+          }
+        ]
+      }
+    },
+    {
+      "family": "A2Z",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-1Thin.otf",
+          "weight": 100,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-2ExtraLight.otf",
+          "weight": 200,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-3Light.otf",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-4Regular.otf",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-5Medium.otf",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-6SemiBold.otf",
+          "weight": 600,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-7Bold.otf",
+          "weight": 700,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-8ExtraBold.otf",
+          "weight": 800,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-9Black.otf",
+          "weight": 900,
+          "style": "normal"
+        }
+      ],
+      "displayName": "에이투지체",
+      "creator": "오토노머스에이투지 · 이주임",
+      "category": "고딕",
+      "mood": "획이 반듯하고 힘 있는 고딕",
+      "tags": [
+        "깔끔한",
+        "두꺼운",
+        "예능",
+        "광고"
+      ],
+      "sourceUrl": "https://freesentation.blog/a2z",
+      "downloadUrl": "https://freesentation.blog/a2z",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://freesentation.blog/a2z",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "에이투지체",
+          "A2Z"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-1Thin.otf",
+            "postScript": "-1Thin",
+            "bytes": 402904,
+            "sha256": "66ff1f4868eaf0f21592d2a9c38b1fb6fb32d9b32786f45ea4955f7a88da07f0"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-2ExtraLight.otf",
+            "postScript": "-2ExtraLight",
+            "bytes": 414692,
+            "sha256": "a74c18f46f328bc67c9a43b83e8a4875cfcde19b608e5fbc4d3bc8eb5149a6ca"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-3Light.otf",
+            "postScript": "-3Light",
+            "bytes": 414552,
+            "sha256": "0af47a109c5b96a04a0ec1c28d70a384ccca913a0654f4b9f7f9793298811967"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-4Regular.otf",
+            "postScript": "-4Regular",
+            "bytes": 416236,
+            "sha256": "5d02a8ab19fec007bc0a05cd920da6a468b14e4dc9934397085be924eea945e7"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-5Medium.otf",
+            "postScript": "-5Medium",
+            "bytes": 417800,
+            "sha256": "2f09be198653707b91fdb01fcecf86441989ff9119de87efffc39c4fed775d39"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-6SemiBold.otf",
+            "postScript": "-6SemiBold",
+            "bytes": 418192,
+            "sha256": "b0f9f183cfb98f8967b482e6657fc2bcfd3b15d40a88aa89d27db5ecc9891510"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-7Bold.otf",
+            "postScript": "-7Bold",
+            "bytes": 416520,
+            "sha256": "c7154e57e0b7fde1c4f4657a3f9f0dc7ee891aec328fbc4f1381b3c379b81e5f"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-8ExtraBold.otf",
+            "postScript": "-8ExtraBold",
+            "bytes": 427168,
+            "sha256": "1db3cb845ba4839e39e92f9b8827f3cc204764392a1db2cc55b01e0383fccb30"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/a2z/bd53d8dc32/-9Black.otf",
+            "postScript": "-9Black",
+            "bytes": 419704,
+            "sha256": "ee41829a05da37d95aa4ca14d091f6f01f52764f81ab5274589851806a932787"
+          }
+        ]
+      }
+    },
+    {
+      "family": "우아한 세리프",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/font/6e00cbd4be/GraceSerif-Regular.ttf",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/font/6e00cbd4be/GraceSerif-Bold.ttf",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "우아한 세리프",
+      "creator": "페어 타입 파운드리 · 이희배",
+      "category": "명조",
+      "mood": "화려하고 굵기 대비가 큰 명조",
+      "tags": [
+        "고급스러운",
+        "독특한",
+        "영화·드라마",
+        "광고"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1800",
+      "downloadUrl": "https://noonnu.cc/font_page/1800",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://noonnu.cc/font_page/1800",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "우아한 세리프"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/font/6e00cbd4be/GraceSerif-Regular.ttf",
+            "postScript": "GraceSerif-Regular",
+            "bytes": 650808,
+            "sha256": "c8a9b3cafbe3458142ef08b427602364f69b63d7998a629b066a0ed9831e0b8b"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/font/6e00cbd4be/GraceSerif-Bold.ttf",
+            "postScript": "GraceSerif-Bold",
+            "bytes": 595176,
+            "sha256": "c35b697c4eea2ba5ace0eb2a3d6131559033278b58869e2e142b98e630284819"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Wanted Sans",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/wanted-sans/3b98f3ba15/WantedSans-Regular.otf",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/wanted-sans/3b98f3ba15/WantedSans-Medium.otf",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/wanted-sans/3b98f3ba15/WantedSans-SemiBold.otf",
+          "weight": 600,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/wanted-sans/3b98f3ba15/WantedSans-Bold.otf",
+          "weight": 700,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/wanted-sans/3b98f3ba15/WantedSans-ExtraBold.otf",
+          "weight": 800,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/wanted-sans/3b98f3ba15/WantedSans-Black.otf",
+          "weight": 900,
+          "style": "normal"
+        }
+      ],
+      "displayName": "원티드 산스",
+      "creator": "원티드랩",
+      "category": "고딕",
+      "mood": "기하학적이고 또렷한 고딕",
+      "tags": [
+        "깔끔한",
+        "광고",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://github.com/wanteddev/wanted-sans",
+      "downloadUrl": "https://github.com/wanteddev/wanted-sans",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://github.com/wanteddev/wanted-sans",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "Wanted Sans"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/wanted-sans/3b98f3ba15/WantedSans-Regular.otf",
+            "postScript": "WantedSans-Regular",
+            "bytes": 1346604,
+            "sha256": "1944767d948318570793eda00986d463e07017d9dcc7cef3bd7e77fe032fd2fb"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/wanted-sans/3b98f3ba15/WantedSans-Medium.otf",
+            "postScript": "WantedSans-Medium",
+            "bytes": 1360032,
+            "sha256": "7dad2dfda91663fb8cf98907dc7839c1fa89ddb3a8e0b98dffe55a6ebaff2604"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/wanted-sans/3b98f3ba15/WantedSans-SemiBold.otf",
+            "postScript": "WantedSans-SemiBold",
+            "bytes": 1357544,
+            "sha256": "b17b0a5979c870965a9c174082f71fb0f6c4ea09ad6db28f6327995db11f65fc"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/wanted-sans/3b98f3ba15/WantedSans-Bold.otf",
+            "postScript": "WantedSans-Bold",
+            "bytes": 1349152,
+            "sha256": "bf29dc540812833b954ae2531a119256305849530d8e191def07f4a9cdeea5c7"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/wanted-sans/3b98f3ba15/WantedSans-ExtraBold.otf",
+            "postScript": "WantedSans-ExtraBold",
+            "bytes": 1335800,
+            "sha256": "9289a05774bca91bc11687b3a23c763404c712480a52897add693403ba73bea1"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/wanted-sans/3b98f3ba15/WantedSans-Black.otf",
+            "postScript": "WantedSans-Black",
+            "bytes": 1318608,
+            "sha256": "099b549f42ab4c1880e767fba7a5d6aa6a2782d00696db824a3207133f2a003a"
           }
         ]
       }
@@ -865,6 +1708,87 @@
       }
     },
     {
+      "family": "Cafe24 Oneprettynight OTF",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-oneprettynight-otf/2083bf391f/Cafe24OneprettynightOTF.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "카페24 고운밤",
+      "creator": "카페24",
+      "category": "손글씨",
+      "mood": "가는 펜으로 차분히 쓴 손글씨",
+      "tags": [
+        "감성적인",
+        "브이로그",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://fonts.cafe24.com/",
+      "downloadUrl": "https://fonts.cafe24.com/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://fonts.cafe24.com/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "카페24 고운밤 OTF",
+          "Cafe24 Oneprettynight OTF"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-oneprettynight-otf/2083bf391f/Cafe24OneprettynightOTF.otf",
+            "postScript": "Cafe24OneprettynightOTF",
+            "bytes": 2318592,
+            "sha256": "455a3782416ca53d1ee0a425a3ea0a6b25227429a9947e3f997aaffab48e6744"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Cafe24 Danjunghae OTF",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-danjunghae-otf/ec3cfee28d/Cafe24DanjunghaeOTF.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "카페24 단정해",
+      "creator": "카페24",
+      "category": "명조",
+      "mood": "굵은 획이 또렷한 명조",
+      "tags": [
+        "감성적인",
+        "고급스러운",
+        "영화·드라마",
+        "광고"
+      ],
+      "sourceUrl": "https://fonts.cafe24.com/",
+      "downloadUrl": "https://fonts.cafe24.com/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://fonts.cafe24.com/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "카페24 단정해 OTF",
+          "Cafe24 Danjunghae OTF"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-danjunghae-otf/ec3cfee28d/Cafe24DanjunghaeOTF.otf",
+            "postScript": "Cafe24DanjunghaeOTF",
+            "bytes": 1892952,
+            "sha256": "ac0b718e6cb5c9da4020b0d8235bfa25b4787ef56c4c1dad26c1e2fc5e1dc646"
+          }
+        ]
+      }
+    },
+    {
       "family": "Cafe24 Dongdong",
       "faces": [
         {
@@ -900,6 +1824,46 @@
             "postScript": "Cafe24DongdongRegular",
             "bytes": 8175088,
             "sha256": "a5ccae1a8c108ba15535ea3b08f8f4ef63b6fc2a45848c5fa6c570d741146d8d"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Cafe24 Shiningstar",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-shiningstar/3d7a612cf0/Cafe24Shiningstar.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "카페24 빛나는별",
+      "creator": "카페24",
+      "category": "손글씨",
+      "mood": "빠르게 흘려 쓴 손글씨",
+      "tags": [
+        "감성적인",
+        "장난스러운",
+        "브이로그"
+      ],
+      "sourceUrl": "https://fonts.cafe24.com/",
+      "downloadUrl": "https://fonts.cafe24.com/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://fonts.cafe24.com/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "카페24 빛나는별",
+          "Cafe24 Shiningstar"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-shiningstar/3d7a612cf0/Cafe24Shiningstar.ttf",
+            "postScript": "Cafe24Shiningstar",
+            "bytes": 9172384,
+            "sha256": "6e8f5d9ace7f27e71f7081a1829fb1ea7ab979ee9cbf26e551d80114b3a86ecd"
           }
         ]
       }
@@ -988,6 +1952,47 @@
       }
     },
     {
+      "family": "Cafe24 Ssurround air OTF",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-ssurround-air-otf/ac07213656/Cafe24SsurroundairOTF.woff2",
+          "weight": 300,
+          "style": "normal"
+        }
+      ],
+      "displayName": "카페24 써라운드 에어",
+      "creator": "카페24",
+      "category": "고딕",
+      "mood": "가늘고 둥근 고딕",
+      "tags": [
+        "깔끔한",
+        "둥근",
+        "감성적인",
+        "브이로그"
+      ],
+      "sourceUrl": "https://fonts.cafe24.com/",
+      "downloadUrl": "https://fonts.cafe24.com/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://fonts.cafe24.com/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "카페24 써라운드 에어 OTF",
+          "Cafe24 Ssurround air OTF"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-ssurround-air-otf/ac07213656/Cafe24SsurroundairOTF.otf",
+            "postScript": "Cafe24SsurroundairOTF",
+            "bytes": 1266476,
+            "sha256": "7049851a7e8eadaf6bdabe95facc696cf7d06a05028ccc322053836e4f930946"
+          }
+        ]
+      }
+    },
+    {
       "family": "Cafe24 Ohsquare",
       "faces": [
         {
@@ -1070,6 +2075,206 @@
       }
     },
     {
+      "family": "Cafe24 PRO Slim",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-pro-slim/d1a322fa03/Cafe24PROSlimAir.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-pro-slim/d1a322fa03/Cafe24PROSlimFit.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-pro-slim/d1a322fa03/Cafe24PROSlimMax.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "카페24 프로슬림",
+      "creator": "카페24",
+      "category": "고딕",
+      "mood": "좁고 길쭉한 고딕",
+      "tags": [
+        "깔끔한",
+        "두꺼운",
+        "예능",
+        "광고"
+      ],
+      "sourceUrl": "https://fonts.cafe24.com/",
+      "downloadUrl": "https://fonts.cafe24.com/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://fonts.cafe24.com/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "카페24 프로슬림",
+          "Cafe24 PRO Slim"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-pro-slim/d1a322fa03/Cafe24PROSlimAir.otf",
+            "postScript": "Cafe24PROSlimAir",
+            "bytes": 290776,
+            "sha256": "a61bae08ccf16e18e6187354af16b322d8484e475607ff249cdbc361fd6cdc52"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-pro-slim/d1a322fa03/Cafe24PROSlimFit.otf",
+            "postScript": "Cafe24PROSlimFit",
+            "bytes": 284776,
+            "sha256": "d8a053788b5e9d7bf78686740ea378703447f21702a2169f43a7dfbbcbea8d2e"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-pro-slim/d1a322fa03/Cafe24PROSlimMax.otf",
+            "postScript": "Cafe24PROSlimMax",
+            "bytes": 298052,
+            "sha256": "4b8ee1be8adb4d3fc8958ada15044916f26b0dcca8b0db8341eb8a78662ad787"
+          }
+        ]
+      }
+    },
+    {
+      "family": "KERIS KEDU OTF",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/keris-kedu-otf/5b6fa2f527/KERISKEDUOTF_R.otf",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/keris-kedu-otf/5b6fa2f527/KERISKEDUOTF_B.otf",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "케리스 케듀체",
+      "creator": "KERIS",
+      "category": "제목",
+      "mood": "통통하고 장난기 있는 제목체",
+      "tags": [
+        "귀여운",
+        "두꺼운",
+        "장난스러운",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "downloadUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "케리스 케듀체 OTF R",
+          "케리스 케듀체 OTF B",
+          "KERIS KEDU OTF"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/keris-kedu-otf/5b6fa2f527/KERISKEDUOTF_R.otf",
+            "postScript": "KERISKEDUOTF_R",
+            "bytes": 383160,
+            "sha256": "96cd4c6430e1c4fb4cf8deee27cae9b9231bd4b9a63b4b00226ef9904f53bdb9"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/keris-kedu-otf/5b6fa2f527/KERISKEDUOTF_B.otf",
+            "postScript": "KERISKEDUOTF_B",
+            "bytes": 438464,
+            "sha256": "062ff192a254331e715752fbc503b336ec36164f17519f642fc9d5fa435b9477"
+          }
+        ]
+      }
+    },
+    {
+      "family": "KERIS KEDU",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/keris-kedu/31fc3b36a1/KERISKEDU_Line.ttf",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "케리스 케듀체 라인",
+      "creator": "KERIS",
+      "category": "제목",
+      "mood": "그림자가 달린 테두리 글씨",
+      "tags": [
+        "귀여운",
+        "장난스러운",
+        "독특한",
+        "예능"
+      ],
+      "sourceUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "downloadUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "케리스 케듀체 Line",
+          "KERIS KEDU"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/keris-kedu/31fc3b36a1/KERISKEDU_Line.ttf",
+            "postScript": "KERISKEDU_Line",
+            "bytes": 1856068,
+            "sha256": "eb0743251a555bb4c732808fd63e7d5c17a712190236b0a001ca47730f3ca82b"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Tenada",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/tenada/80b69a4f81/Tenada.ttf",
+          "weight": 800,
+          "style": "normal"
+        }
+      ],
+      "displayName": "태나다체",
+      "creator": "태나다",
+      "category": "제목",
+      "mood": "획 사이가 끊긴 스텐실 제목체",
+      "tags": [
+        "두꺼운",
+        "레트로",
+        "독특한",
+        "예능",
+        "광고"
+      ],
+      "sourceUrl": "https://en.tenada.co.kr/",
+      "downloadUrl": "https://en.tenada.co.kr/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://en.tenada.co.kr/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "태나다체",
+          "Tenada"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/tenada/80b69a4f81/Tenada.ttf",
+            "postScript": "Tenada",
+            "bytes": 996112,
+            "sha256": "fe49ddd026d8fcc36ef66d56a50bf1cb64e51afdc68dea3d73740ae11148e684"
+          }
+        ]
+      }
+    },
+    {
       "family": "Paperozi",
       "faces": [
         {
@@ -1129,6 +2334,240 @@
       "licenseUrl": "https://freesentation.blog/paperlogyfont",
       "checkedAt": "2026-08-09",
       "createdAt": "2026-08-09"
+    },
+    {
+      "family": "Pyeojin Gothic",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pyeojin-gothic/d4cfae6eef/PyeojinGothic-Light.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pyeojin-gothic/d4cfae6eef/PyeojinGothic-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pyeojin-gothic/d4cfae6eef/PyeojinGothic-Medium.woff2",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pyeojin-gothic/d4cfae6eef/PyeojinGothic-Semibold.woff2",
+          "weight": 600,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pyeojin-gothic/d4cfae6eef/PyeojinGothic-Bold.woff2",
+          "weight": 700,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pyeojin-gothic/d4cfae6eef/PyeojinGothic-Extrabold.woff2",
+          "weight": 800,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pyeojin-gothic/d4cfae6eef/PyeojinGothic-Black.woff2",
+          "weight": 900,
+          "style": "normal"
+        }
+      ],
+      "displayName": "펴진고딕",
+      "creator": "서지환",
+      "category": "고딕",
+      "mood": "넓고 시원한 고딕",
+      "tags": [
+        "깔끔한",
+        "광고",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/1586",
+      "downloadUrl": "https://noonnu.cc/font_page/1586",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://noonnu.cc/font_page/1586",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "Pyeojin Gothic"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pyeojin-gothic/d4cfae6eef/PyeojinGothic-Light.otf",
+            "postScript": "PyeojinGothic-Light",
+            "bytes": 4462560,
+            "sha256": "15f20d6cd8121efb50907a747cb2cd0b84dece8edff5971fd4002a28c09ee2a1"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pyeojin-gothic/d4cfae6eef/PyeojinGothic-Regular.otf",
+            "postScript": "PyeojinGothic-Regular",
+            "bytes": 4478156,
+            "sha256": "7582a7f8d3e0b96e3a18c0ec8de6ee9bddc5af15ba246b5491db342e5ffe08c1"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pyeojin-gothic/d4cfae6eef/PyeojinGothic-Medium.otf",
+            "postScript": "PyeojinGothic-Medium",
+            "bytes": 4442712,
+            "sha256": "62d54b1a0a89c815ae50c5e8df03784743c44527c801b55c798fe97b0f1daba9"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pyeojin-gothic/d4cfae6eef/PyeojinGothic-Semibold.otf",
+            "postScript": "PyeojinGothic-Semibold",
+            "bytes": 4415060,
+            "sha256": "a819f964b20c3250b541d53e2a18382984f5025db7de6b5ad2079361c5f1a2b4"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pyeojin-gothic/d4cfae6eef/PyeojinGothic-Bold.otf",
+            "postScript": "PyeojinGothic-Bold",
+            "bytes": 4372784,
+            "sha256": "d008d5fb9b6f4cb7932ae5ea960948fae38f3d2f3d2242949c04ed0d87205c2b"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pyeojin-gothic/d4cfae6eef/PyeojinGothic-Extrabold.otf",
+            "postScript": "PyeojinGothic-Extrabold",
+            "bytes": 4336612,
+            "sha256": "f01cd1d95fb001fdd07cacc96e96f49ff18a7787b40ecf2097dbc203c7c8e7b4"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/pyeojin-gothic/d4cfae6eef/PyeojinGothic-Black.otf",
+            "postScript": "PyeojinGothic-Black",
+            "bytes": 4307312,
+            "sha256": "2dac36378b5895bdacb401430bbba4c90dda8e168d7c76ff13133d78d2740a7e"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Freesentation",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-1Thin.woff2",
+          "weight": 100,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-2ExtraLight.woff2",
+          "weight": 200,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-3Light.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-4Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-5Medium.woff2",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-6SemiBold.woff2",
+          "weight": 600,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-7Bold.woff2",
+          "weight": 700,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-8ExtraBold.woff2",
+          "weight": 800,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-9Black.woff2",
+          "weight": 900,
+          "style": "normal"
+        }
+      ],
+      "displayName": "프리젠테이션",
+      "creator": "이주임",
+      "category": "고딕",
+      "mood": "발표 자료에 맞춘 또렷한 고딕",
+      "tags": [
+        "깔끔한",
+        "다큐",
+        "광고",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://freesentation.blog/",
+      "downloadUrl": "https://freesentation.blog/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://freesentation.blog/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "프리젠테이션",
+          "Freesentation"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-1Thin.ttf",
+            "postScript": "Freesentation-1Thin",
+            "bytes": 2742000,
+            "sha256": "89448875d129c9c1f50e305e2fa8b7952ae5e1c387c15f711542de8cf9f6fb91"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-2ExtraLight.ttf",
+            "postScript": "Freesentation-2ExtraLight",
+            "bytes": 2723000,
+            "sha256": "ed8ec6c38a2898a7cdaca9eb6f8db075522f44779ee6d274f86a841fc6459ce4"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-3Light.ttf",
+            "postScript": "Freesentation-3Light",
+            "bytes": 2710212,
+            "sha256": "1749e67206f747d53d4e985ba715c4e36fdee69a777ce17a9be1164f3bb65843"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-4Regular.ttf",
+            "postScript": "Freesentation-4Regular",
+            "bytes": 2695384,
+            "sha256": "0d5e767d3c40e449462fa5e6cbe40c03e1031e4a955acb45087ad341ecad1dc1"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-5Medium.ttf",
+            "postScript": "Freesentation-5Medium",
+            "bytes": 2680896,
+            "sha256": "760568d7466b59c9aa21db4c44b7c1aab7a2369080220d4142c4a5b0de0bf4fc"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-6SemiBold.ttf",
+            "postScript": "Freesentation-6SemiBold",
+            "bytes": 2668224,
+            "sha256": "2a3f129d57d49cc7c428cf2fc310b2dfb44700f4a65e0e35aa36ecdf4a163a39"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-7Bold.ttf",
+            "postScript": "Freesentation-7Bold",
+            "bytes": 2651336,
+            "sha256": "5761148fd2b30ffd516fb78fea58b5b6ef73b3ad7245efd00ae4e5ca23a33509"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-8ExtraBold.ttf",
+            "postScript": "Freesentation-8ExtraBold",
+            "bytes": 2634976,
+            "sha256": "ac9754425ad4482fb9e08006716197aa173206dd1d646aa363f99f0bd475006f"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/freesentation/7831b63e07/Freesentation-9Black.ttf",
+            "postScript": "Freesentation-9Black",
+            "bytes": 2621528,
+            "sha256": "6e497cf1d4242bf5e5ab46fe068a42222b7538cacd26d88873dbc36589627ac5"
+          }
+        ]
+      }
     },
     {
       "family": "Pretendard",
@@ -1258,6 +2697,466 @@
       }
     },
     {
+      "family": "Hakgyoansim Geurimilgi OTF",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-geurimilgi-otf/46bb045ecc/HakgyoansimGeurimilgiOTF-R.otf",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "학교안심 그림일기",
+      "creator": "KERIS",
+      "category": "손글씨",
+      "mood": "둥글고 반듯한 일기장 글씨",
+      "tags": [
+        "귀여운",
+        "둥근",
+        "브이로그",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000001",
+      "downloadUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000001",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000001",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "학교안심 그림일기 OTF",
+          "Hakgyoansim Geurimilgi OTF"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-geurimilgi-otf/46bb045ecc/HakgyoansimGeurimilgiOTF-R.otf",
+            "postScript": "HakgyoansimGeurimilgiOTF-R",
+            "bytes": 730184,
+            "sha256": "2b6941298b9fcc60231d7db22bfd145561878df9035ff8179888361f42ecc420"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Hakgyoansim Nadeuri OTF",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-nadeuri-otf/368a45293a/HakgyoansimNadeuriOTF-L.otf",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-nadeuri-otf/368a45293a/HakgyoansimNadeuriOTF-B.otf",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "학교안심 나들이",
+      "creator": "KERIS",
+      "category": "손글씨",
+      "mood": "굵은 펜으로 또박또박 쓴 손글씨",
+      "tags": [
+        "귀여운",
+        "장난스러운",
+        "브이로그",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000002",
+      "downloadUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000002",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000002",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "학교안심 나들이 OTF",
+          "Hakgyoansim Nadeuri OTF"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-nadeuri-otf/368a45293a/HakgyoansimNadeuriOTF-L.otf",
+            "postScript": "HakgyoansimNadeuriOTF-L",
+            "bytes": 359944,
+            "sha256": "324f827df57a34ec526d98a6d3bc863534060bef67e588991df5bfc0597f566c"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-nadeuri-otf/368a45293a/HakgyoansimNadeuriOTF-B.otf",
+            "postScript": "HakgyoansimNadeuriOTF-B",
+            "bytes": 366572,
+            "sha256": "f5163971e44adfc6975b80ac3ab4470f4ea39a9443734e69ee6760dee4ee3217"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Hakgyoansim Bareondotum",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-bareondotum/364794c4ea/HakgyoansimBareondotumR.otf",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-bareondotum/364794c4ea/HakgyoansimBareondotumB.otf",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "학교안심 바른돋움",
+      "creator": "KERIS",
+      "category": "고딕",
+      "mood": "반듯하고 단정한 고딕",
+      "tags": [
+        "깔끔한",
+        "다큐",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "downloadUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "학교안심 바른돋움",
+          "Hakgyoansim Bareondotum"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-bareondotum/364794c4ea/HakgyoansimBareondotumR.otf",
+            "postScript": "HakgyoansimBareondotumR",
+            "bytes": 670288,
+            "sha256": "44bf0c9af2484d6452e67d2337f355f85c17984fb386a7d92ab5617642958455"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-bareondotum/364794c4ea/HakgyoansimBareondotumB.otf",
+            "postScript": "HakgyoansimBareondotumB",
+            "bytes": 667916,
+            "sha256": "28ef828b5b7591a19c0a4bb485e846e5f8837c69846af168e7b6f33b528acb6b"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Hakgyoansim Badasseugi OTF",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-badasseugi-otf/fd4f706edc/HakgyoansimBadasseugiOTF-L.otf",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-badasseugi-otf/fd4f706edc/HakgyoansimBadasseugiOTF-B.otf",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "학교안심 받아쓰기",
+      "creator": "KERIS",
+      "category": "손글씨",
+      "mood": "연필로 또박또박 쓴 글씨",
+      "tags": [
+        "귀여운",
+        "감성적인",
+        "브이로그",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000004",
+      "downloadUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000004",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000004",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "학교안심 받아쓰기 OTF",
+          "Hakgyoansim Badasseugi OTF"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-badasseugi-otf/fd4f706edc/HakgyoansimBadasseugiOTF-L.otf",
+            "postScript": "HakgyoansimBadasseugiOTF-L",
+            "bytes": 853348,
+            "sha256": "46c9ff23417745fb925d71c0f1b570cd1d03bbe723b31079fc464d97977de06f"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-badasseugi-otf/fd4f706edc/HakgyoansimBadasseugiOTF-B.otf",
+            "postScript": "HakgyoansimBadasseugiOTF-B",
+            "bytes": 957588,
+            "sha256": "746bfb896204da25c805633b6684317687693d61521ec94222182b9a59de5fed"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Hakgyoansim Byeolbichhaneul OTF",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-byeolbichhaneul-otf/a3df2207e4/HakgyoansimByeolbichhaneulOTF-L.otf",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-byeolbichhaneul-otf/a3df2207e4/HakgyoansimByeolbichhaneulOTF-B.otf",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "학교안심 별빛하늘",
+      "creator": "KERIS",
+      "category": "제목",
+      "mood": "글자 속에 별이 들어간 제목체",
+      "tags": [
+        "귀여운",
+        "두꺼운",
+        "독특한",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000005",
+      "downloadUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000005",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000005",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "학교안심 별빛하늘 OTF",
+          "Hakgyoansim Byeolbichhaneul OTF"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-byeolbichhaneul-otf/a3df2207e4/HakgyoansimByeolbichhaneulOTF-L.otf",
+            "postScript": "HakgyoansimByeolbichhaneulOTF-L",
+            "bytes": 511148,
+            "sha256": "bbf50d1dcb5b682f41e489aa9dc5be79979d605efc671739cc5af347d9c1a85d"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-byeolbichhaneul-otf/a3df2207e4/HakgyoansimByeolbichhaneulOTF-B.otf",
+            "postScript": "HakgyoansimByeolbichhaneulOTF-B",
+            "bytes": 534064,
+            "sha256": "47c162ac30ea8c174b22fbbb8542962f4bdd7dd33e89e45d3896665185256bdc"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Hakgyoansim Sowooju",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-Thin.otf",
+          "weight": 100,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-ExtraLight.otf",
+          "weight": 200,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-Light.otf",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-Regular.otf",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-Medium.otf",
+          "weight": 500,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-SemiBold.otf",
+          "weight": 600,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-Bold.otf",
+          "weight": 700,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-ExtraBold.otf",
+          "weight": 800,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-Black.otf",
+          "weight": 900,
+          "style": "normal"
+        }
+      ],
+      "displayName": "학교안심 소우주",
+      "creator": "KERIS",
+      "category": "고딕",
+      "mood": "굵기가 아홉 가지인 부드러운 고딕",
+      "tags": [
+        "깔끔한",
+        "광고",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "downloadUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "학교안심 소우주",
+          "Hakgyoansim Sowooju"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-Thin.otf",
+            "postScript": "HakgyoansimSowooju-Thin",
+            "bytes": 574332,
+            "sha256": "ac9d099e0e1f0564539cc48fe9baf71f5933e579633e681a317b3490c6790c3a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-ExtraLight.otf",
+            "postScript": "HakgyoansimSowooju-ExtraLight",
+            "bytes": 573236,
+            "sha256": "5caebbe2dc4a7bc7712f6f9d5eb53e36db79ea67d7004e447c81ddc17587497a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-Light.otf",
+            "postScript": "HakgyoansimSowooju-Light",
+            "bytes": 571620,
+            "sha256": "3c6d94912212312c94bdb750ced34bec2b1c072c8d204c81afe61c2a90eb861a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-Regular.otf",
+            "postScript": "HakgyoansimSowooju-Regular",
+            "bytes": 570004,
+            "sha256": "1093fe025c54e123b4350301fc2918f8c78b37cc9656675ae5379a9281206732"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-Medium.otf",
+            "postScript": "HakgyoansimSowooju-Medium",
+            "bytes": 577772,
+            "sha256": "b7f28a5d7cc91cc304b7c1fe01f55b2d59054e2b04361e9dbaaba72d130830e6"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-SemiBold.otf",
+            "postScript": "HakgyoansimSowooju-SemiBold",
+            "bytes": 584544,
+            "sha256": "d69eea03ccf5a67ee745e07d2435d0c5832e75d5b322933704dd7fc680880299"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-Bold.otf",
+            "postScript": "HakgyoansimSowooju-Bold",
+            "bytes": 590884,
+            "sha256": "4eb7b354bc7a659b95cefda3a5db72153dc06abe7f827a75a0c25f0925fe51a8"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-ExtraBold.otf",
+            "postScript": "HakgyoansimSowooju-ExtraBold",
+            "bytes": 592548,
+            "sha256": "8ae71e68a0f34aaa16436bb2e9282e09f6874be44a06fea4b222c4f831685fc5"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-sowooju/a213c0d7dd/HakgyoansimSowooju-Black.otf",
+            "postScript": "HakgyoansimSowooju-Black",
+            "bytes": 590108,
+            "sha256": "293a68b3d60b5dc79f637df44c050071486ce1aa72246e04885930ff25c60ebe"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Hakgyoansim Edge",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-edge/30bd6c6f49/HakgyoansimEdge-Regular.otf",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "학교안심 엣지",
+      "creator": "KERIS",
+      "category": "제목",
+      "mood": "굵기 대비가 강한 세련된 제목체",
+      "tags": [
+        "두꺼운",
+        "고급스러운",
+        "독특한",
+        "영화·드라마",
+        "광고"
+      ],
+      "sourceUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "downloadUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "학교안심 엣지",
+          "Hakgyoansim Edge"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-edge/30bd6c6f49/HakgyoansimEdge-Regular.otf",
+            "postScript": "HakgyoansimEdge-Regular",
+            "bytes": 939020,
+            "sha256": "b0a4dd4156a8e4e78bff1fef7da049901a4b793144a4841fe95e8e1b797e5401"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Hakgyoansim Wooju",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-wooju/782be108d2/HakgyoansimWoojuR.otf",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "학교안심 우주",
+      "creator": "KERIS",
+      "category": "고딕",
+      "mood": "가늘고 부드러운 고딕",
+      "tags": [
+        "깔끔한",
+        "감성적인",
+        "브이로그",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "downloadUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://copyright.keris.or.kr/wft/fntDwnld",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "학교안심 우주",
+          "Hakgyoansim Wooju"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-wooju/782be108d2/HakgyoansimWoojuR.otf",
+            "postScript": "HakgyoansimWoojuR",
+            "bytes": 892716,
+            "sha256": "c6af15be9c1eb2710e5221e38cce823bbdc9d0c96698607174701432c697ed88"
+          }
+        ]
+      }
+    },
+    {
       "family": "BM HANNA Pro",
       "faces": [
         {
@@ -1299,6 +3198,96 @@
       }
     },
     {
+      "family": "히피체",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/font/47a11d387d/HippieChe.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "히피체",
+      "creator": "디셋",
+      "category": "손글씨",
+      "mood": "납작하고 자유로운 마커 글씨",
+      "tags": [
+        "장난스러운",
+        "독특한",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://bydisset.com/",
+      "downloadUrl": "https://bydisset.com/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://bydisset.com/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "히피체"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/font/47a11d387d/HippieChe.ttf",
+            "postScript": "HippieChe",
+            "bytes": 8215700,
+            "sha256": "a3b0c21e27c79edf62434c825a16d94bcc1c19b0dea4c5bb1d8c37234974e70c"
+          }
+        ]
+      }
+    },
+    {
+      "family": "D2Coding",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/d2coding/94c6101f1d/D2Coding.ttf",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/d2coding/94c6101f1d/D2CodingBold.ttf",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "D2Coding",
+      "creator": "네이버",
+      "category": "고딕",
+      "mood": "글자 폭이 일정한 코딩용 고딕",
+      "tags": [
+        "깔끔한",
+        "레트로",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://github.com/naver/d2codingfont",
+      "downloadUrl": "https://github.com/naver/d2codingfont",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://github.com/naver/d2codingfont",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "D2Coding"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/d2coding/94c6101f1d/D2Coding.ttf",
+            "postScript": "D2Coding",
+            "bytes": 4119812,
+            "sha256": "9fd172f9433617ec29f71e1762a2904ea1cf04be957e430fa4559e54a9f382f1"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/d2coding/94c6101f1d/D2CodingBold.ttf",
+            "postScript": "D2CodingBold",
+            "bytes": 4343508,
+            "sha256": "73da0031d4c599b6af99153a25577c00ecb8a33a5f4eb85e48e36fee038c67c4"
+          }
+        ]
+      }
+    },
+    {
       "family": "GMarketSans",
       "faces": [
         {
@@ -1328,6 +3317,68 @@
       "licenseUrl": "https://corp.gmarket.com/fonts/",
       "checkedAt": "2026-08-09",
       "createdAt": "2026-08-09"
+    },
+    {
+      "family": "LINE Seed Sans KR",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/line-seed-sans-kr/17eb769d93/LINESeedSansKR-Thin.woff2",
+          "weight": 100,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/line-seed-sans-kr/17eb769d93/LINESeedSansKR-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/line-seed-sans-kr/17eb769d93/LINESeedSansKR-Bold.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "LINE Seed",
+      "creator": "LY Corporation",
+      "category": "고딕",
+      "mood": "둥근 원과 곧은 선이 만나는 고딕",
+      "tags": [
+        "깔끔한",
+        "브이로그",
+        "광고",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://seed.line.me/index_kr.html",
+      "downloadUrl": "https://seed.line.me/index_kr.html",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://seed.line.me/index_kr.html",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "LINE Seed Sans KR"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/line-seed-sans-kr/17eb769d93/LINESeedSansKR-Thin.otf",
+            "postScript": "LINESeedSansKR-Thin",
+            "bytes": 3253992,
+            "sha256": "bf4d5301286f028ade845f98aed509c2dde21415fc2148b336f2d9ba9dd9477f"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/line-seed-sans-kr/17eb769d93/LINESeedSansKR-Regular.otf",
+            "postScript": "LINESeedSansKR-Regular",
+            "bytes": 3200472,
+            "sha256": "227e8d3cfafb20f3dcf242a23af0a608c97198699dae8976841b9a5c7c47fff0"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/line-seed-sans-kr/17eb769d93/LINESeedSansKR-Bold.otf",
+            "postScript": "LINESeedSansKR-Bold",
+            "bytes": 3154728,
+            "sha256": "f63c5062b4f57d8907e81b39975d6d69060a90c37e8825c102064b14e19a73bf"
+          }
+        ]
+      }
     },
     {
       "family": "NeoDunggeunmo",
