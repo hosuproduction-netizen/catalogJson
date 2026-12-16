@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1797411417182,
-  "publishedAt": "2026-12-16T08:56:57.182Z",
+  "catalogVersion": 1797415413791,
+  "publishedAt": "2026-12-16T10:03:33.791Z",
   "fonts": [
     {
       "family": "Galmuri11",
@@ -873,6 +873,144 @@
             "postScript": "Mona12-Bold",
             "bytes": 3964964,
             "sha256": "41e122fddd49444a3c0b3d614296f37478f32ee4376647ebe0878aca0a80d83d"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Baekrokdang Gojae",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/baekrokdang-gojae/338acc272f/BaekrokdangGojae-Regular.ttf",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "백록당 고재체",
+      "creator": "백록당",
+      "category": "제목",
+      "mood": "훈민정음처럼 점을 찍은 넓은 제목체",
+      "tags": [
+        "레트로",
+        "고급스러운",
+        "독특한",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/2063",
+      "downloadUrl": "https://noonnu.cc/font_page/2063",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://noonnu.cc/font_page/2063",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "백록당 고재체",
+          "Baekrokdang Gojae"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/baekrokdang-gojae/338acc272f/BaekrokdangGojae-Regular.ttf",
+            "postScript": "BaekrokdangGojae-Regular",
+            "bytes": 4835616,
+            "sha256": "ff50815aa4350dc414f51d71d9b14c2866db57b3ec576c81f47419316a53a858"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Baekrokdang Baekja",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/baekrokdang-baekja/0e56bda02b/BaekrokdangBaekja-Regular.ttf",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "백록당 백자체",
+      "creator": "백록당",
+      "category": "제목",
+      "mood": "가늘고 길쭉한 훈민정음 느낌의 글씨",
+      "tags": [
+        "감성적인",
+        "고급스러운",
+        "독특한",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/2065",
+      "downloadUrl": "https://noonnu.cc/font_page/2065",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://noonnu.cc/font_page/2065",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "백록당 백자체",
+          "Baekrokdang Baekja"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/baekrokdang-baekja/0e56bda02b/BaekrokdangBaekja-Regular.ttf",
+            "postScript": "BaekrokdangBaekja-Regular",
+            "bytes": 3092704,
+            "sha256": "bbe147c4fcf226ece2edb3b52e3ff6260d62b07c93d5d0470e66986f0b88b161"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Baekrokdang Tanhwamok",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/baekrokdang-tanhwamok/733812825f/BaekrokdangTanhwamok-Regular.ttf",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/baekrokdang-tanhwamok/733812825f/BaekrokdangTanhwamok-Bold.ttf",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "백록당 탄화목체",
+      "creator": "백록당",
+      "category": "제목",
+      "mood": "훈민정음처럼 점을 찍은 단단한 제목체",
+      "tags": [
+        "레트로",
+        "고급스러운",
+        "독특한",
+        "다큐",
+        "영화·드라마",
+        "광고"
+      ],
+      "sourceUrl": "https://noonnu.cc/font_page/2064",
+      "downloadUrl": "https://noonnu.cc/font_page/2064",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://noonnu.cc/font_page/2064",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "백록당 탄화목체",
+          "Baekrokdang Tanhwamok"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/baekrokdang-tanhwamok/733812825f/BaekrokdangTanhwamok-Regular.ttf",
+            "postScript": "BaekrokdangTanhwamok-Regular",
+            "bytes": 4347308,
+            "sha256": "2be5408b876da62f5f7a7c7e6e68245b66a0333e2889f4a1f07b5510dc59c603"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/baekrokdang-tanhwamok/733812825f/BaekrokdangTanhwamok-Bold.ttf",
+            "postScript": "BaekrokdangTanhwamok-Bold",
+            "bytes": 4629984,
+            "sha256": "a86005c12642ee561fdd65461891a460d2959cf5b55018753ea2ffaacc8946f7"
           }
         ]
       }
