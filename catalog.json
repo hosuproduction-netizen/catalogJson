@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1797405446786,
-  "publishedAt": "2026-12-16T07:17:26.786Z",
+  "catalogVersion": 1797406252644,
+  "publishedAt": "2026-12-16T07:30:52.644Z",
   "fonts": [
     {
       "family": "Galmuri11",
@@ -76,6 +76,300 @@
       "createdAt": "2026-08-09"
     },
     {
+      "family": "BM kkubulim",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/bm-kkubulim/9ae531a579/BMkkubulim-Regular.otf",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "꾸불림체",
+      "creator": "우아한형제들",
+      "category": "제목",
+      "mood": "구불구불 흔들리는 글씨",
+      "tags": [
+        "장난스러운",
+        "독특한",
+        "예능",
+        "공포"
+      ],
+      "sourceUrl": "https://www.woowahan.com/fonts",
+      "downloadUrl": "https://www.woowahan.com/fonts",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://www.woowahan.com/fonts",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "배달의민족 꾸불림",
+          "BM kkubulim"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/bm-kkubulim/9ae531a579/BMkkubulim-Regular.otf",
+            "postScript": "BMkkubulim-Regular",
+            "bytes": 1673948,
+            "sha256": "88f22402a4aef8511ead09c46547e09752eb62a5e597e68fb18ae908728e1688"
+          }
+        ]
+      }
+    },
+    {
+      "family": "NanumSquare Neo",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquare-neo/a1646bb807/NanumSquareNeoTTF-aLt.woff2",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquare-neo/a1646bb807/NanumSquareNeoTTF-bRg.woff2",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquare-neo/a1646bb807/NanumSquareNeoTTF-cBd.woff2",
+          "weight": 700,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquare-neo/a1646bb807/NanumSquareNeoTTF-dEb.woff2",
+          "weight": 800,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquare-neo/a1646bb807/NanumSquareNeoTTF-eHv.woff2",
+          "weight": 900,
+          "style": "normal"
+        }
+      ],
+      "displayName": "나눔스퀘어 네오",
+      "creator": "네이버 · 산돌",
+      "category": "고딕",
+      "mood": "반듯하고 현대적인 고딕",
+      "tags": [
+        "깔끔한",
+        "다큐",
+        "광고",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://campaign.naver.com/nanumsquare_neo/",
+      "downloadUrl": "https://campaign.naver.com/nanumsquare_neo/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://campaign.naver.com/nanumsquare_neo/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "나눔스퀘어 네오",
+          "NanumSquare Neo"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquare-neo/a1646bb807/NanumSquareNeoTTF-aLt.ttf",
+            "postScript": "NanumSquareNeoTTF-aLt",
+            "bytes": 2185392,
+            "sha256": "1b9af8b2f1a60c35a12f1fd59d99d5fdf9bf970ebdf08221ee247e7c16fc1d06"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquare-neo/a1646bb807/NanumSquareNeoTTF-bRg.ttf",
+            "postScript": "NanumSquareNeoTTF-bRg",
+            "bytes": 2189452,
+            "sha256": "864de849b9d0af7efbd9e855044f5ab3bbf44cc88ddff6b9873ee830b9d3a61f"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquare-neo/a1646bb807/NanumSquareNeoTTF-cBd.ttf",
+            "postScript": "NanumSquareNeoTTF-cBd",
+            "bytes": 2173148,
+            "sha256": "4749fa5691157cf56a59d297b45e88894a646846048018cd7a4117ffb2869767"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquare-neo/a1646bb807/NanumSquareNeoTTF-dEb.ttf",
+            "postScript": "NanumSquareNeoTTF-dEb",
+            "bytes": 2155336,
+            "sha256": "3cedb3ee07aabd894f2c1ad4f0434739ecf28a870674ba73cff016057c764750"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquare-neo/a1646bb807/NanumSquareNeoTTF-eHv.ttf",
+            "postScript": "NanumSquareNeoTTF-eHv",
+            "bytes": 2121084,
+            "sha256": "a2850a335d3211ef19b130d368c961ea11822b67e2b7332bd2de78a486f69005"
+          }
+        ]
+      }
+    },
+    {
+      "family": "NanumSquareRound",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquareround/9b14fa0569/NanumSquareRoundL.ttf",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquareround/9b14fa0569/NanumSquareRoundR.ttf",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquareround/9b14fa0569/NanumSquareRoundB.ttf",
+          "weight": 700,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquareround/9b14fa0569/NanumSquareRoundEB.ttf",
+          "weight": 800,
+          "style": "normal"
+        }
+      ],
+      "displayName": "나눔스퀘어라운드",
+      "creator": "네이버 · 산돌",
+      "category": "고딕",
+      "mood": "모서리가 둥근 깔끔한 고딕",
+      "tags": [
+        "깔끔한",
+        "둥근",
+        "브이로그",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://hangeul.naver.com/font",
+      "downloadUrl": "https://hangeul.naver.com/font",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://hangeul.naver.com/font",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "나눔스퀘어라운드",
+          "NanumSquareRound"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquareround/9b14fa0569/NanumSquareRoundL.ttf",
+            "postScript": "NanumSquareRoundL",
+            "bytes": 1015112,
+            "sha256": "b0bd9e7e067840d55520ce7e45a3e57327144da136b4ab558fb98b200701d071"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquareround/9b14fa0569/NanumSquareRoundR.ttf",
+            "postScript": "NanumSquareRoundR",
+            "bytes": 1063276,
+            "sha256": "52862fdf05b55ba886ca21998222d9598ef84c975e68046b9a8d8f1af09228a0"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquareround/9b14fa0569/NanumSquareRoundB.ttf",
+            "postScript": "NanumSquareRoundB",
+            "bytes": 1030948,
+            "sha256": "61fd37816a1ee1a9336876742392d80bdafd340e5124a088aeda20446e2e15de"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/nanumsquareround/9b14fa0569/NanumSquareRoundEB.ttf",
+            "postScript": "NanumSquareRoundEB",
+            "bytes": 1029388,
+            "sha256": "9e845fc35c5bc4a5b7ed59d85a1760059de5ce55b5e5a4d7535f7efa87695e39"
+          }
+        ]
+      }
+    },
+    {
+      "family": "DNF Bit Bit OTF",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/dnf-bit-bit-otf/6c496bd544/DNFBitBitOTF.otf",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "던파 비트비트체",
+      "creator": "네오플",
+      "category": "제목",
+      "mood": "게임 화면 같은 굵은 픽셀체",
+      "tags": [
+        "두꺼운",
+        "레트로",
+        "예능"
+      ],
+      "sourceUrl": "https://df.nexon.com/data/font/dnfbitbit",
+      "downloadUrl": "https://df.nexon.com/data/font/dnfbitbit",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://df.nexon.com/data/font/dnfbitbit",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "던파 비트비트체 OTF",
+          "DNF Bit Bit OTF"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/dnf-bit-bit-otf/6c496bd544/DNFBitBitOTF.otf",
+            "postScript": "DNFBitBitOTF",
+            "bytes": 394100,
+            "sha256": "173c88b8a414e624e53218c28d65527d651b745540607112ab5aace96f8131f7"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Hakgyoansim Dunggeunmiso OTF",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-dunggeunmiso-otf/33ee67c40b/HakgyoansimDunggeunmisoOTF-R.otf",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-dunggeunmiso-otf/33ee67c40b/HakgyoansimDunggeunmisoOTF-B.otf",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "둥근미소",
+      "creator": "KERIS · 헤움디자인",
+      "category": "제목",
+      "mood": "끝이 둥글고 통통한 제목체",
+      "tags": [
+        "귀여운",
+        "둥근",
+        "두꺼운",
+        "예능",
+        "브이로그",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000003",
+      "downloadUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000003",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000003",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "학교안심 둥근미소 OTF",
+          "Hakgyoansim Dunggeunmiso OTF"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-dunggeunmiso-otf/33ee67c40b/HakgyoansimDunggeunmisoOTF-R.otf",
+            "postScript": "HakgyoansimDunggeunmisoOTF-R",
+            "bytes": 411356,
+            "sha256": "9619621188031e716cf45e85152afe2f7640b010d131a08acdcfa23e8fa746ad"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-dunggeunmiso-otf/33ee67c40b/HakgyoansimDunggeunmisoOTF-B.otf",
+            "postScript": "HakgyoansimDunggeunmisoOTF-B",
+            "bytes": 442548,
+            "sha256": "5c6bf9aad444b60db963a3c40ef5d65b5032edbe7f89df1aed6234ff99563245"
+          }
+        ]
+      }
+    },
+    {
       "family": "LevelUp",
       "faces": [
         {
@@ -133,6 +427,92 @@
             "postScript": "LevelUp-Bold",
             "bytes": 2760872,
             "sha256": "7bf8df9f72997048521e6c5ae5e695a0dbcb2f82bfca665e4c4321eb86a41672"
+          }
+        ]
+      }
+    },
+    {
+      "family": "MaruBuri",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/maruburi/8720a5d971/MaruBuri-ExtraLight.ttf",
+          "weight": 200,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/maruburi/8720a5d971/MaruBuri-Light.ttf",
+          "weight": 300,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/maruburi/8720a5d971/MaruBuri-Regular.ttf",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/maruburi/8720a5d971/MaruBuri-SemiBold.ttf",
+          "weight": 600,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/maruburi/8720a5d971/MaruBuri-Bold.ttf",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "마루 부리",
+      "creator": "네이버",
+      "category": "명조",
+      "mood": "화면에서 잘 읽히는 부드러운 명조",
+      "tags": [
+        "감성적인",
+        "고급스러운",
+        "브이로그",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://hangeul.naver.com/font",
+      "downloadUrl": "https://hangeul.naver.com/font",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://hangeul.naver.com/font",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "마루 부리",
+          "MaruBuri"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/maruburi/8720a5d971/MaruBuri-ExtraLight.ttf",
+            "postScript": "MaruBuri-ExtraLight",
+            "bytes": 3133052,
+            "sha256": "e9562e5ad3efb724e003bd29ef5ff363af1a61c89612e3986dc39bf26978a2eb"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/maruburi/8720a5d971/MaruBuri-Light.ttf",
+            "postScript": "MaruBuri-Light",
+            "bytes": 3187564,
+            "sha256": "d13423f5f1441dba9b063af14c073a46e435651fbd81299d9cccc5a4cf3e0c07"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/maruburi/8720a5d971/MaruBuri-Regular.ttf",
+            "postScript": "MaruBuri-Regular",
+            "bytes": 3268988,
+            "sha256": "803429881927c79dbb49497274244e72b672c56e0503f28262503f77524cba7a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/maruburi/8720a5d971/MaruBuri-SemiBold.ttf",
+            "postScript": "MaruBuri-SemiBold",
+            "bytes": 3277140,
+            "sha256": "2d86f0b4950955fb69f069c415d01a51bbbbcf03682d59a6adab7f5b05d16fe5"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/maruburi/8720a5d971/MaruBuri-Bold.ttf",
+            "postScript": "MaruBuri-Bold",
+            "bytes": 3351940,
+            "sha256": "13aa1058c135e8f0b2c41de4e5e7866b18f970a15db2b1a290227e52dc02aba8"
           }
         ]
       }
@@ -266,6 +646,184 @@
       }
     },
     {
+      "family": "Hakgyoansim Allimjang OTF",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-allimjang-otf/3f1f7fff56/HakgyoansimAllimjangOTF-R.otf",
+          "weight": 400,
+          "style": "normal"
+        },
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-allimjang-otf/3f1f7fff56/HakgyoansimAllimjangOTF-B.otf",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "알림장",
+      "creator": "KERIS · 헤움디자인",
+      "category": "제목",
+      "mood": "꽉 차고 힘 있는 제목체",
+      "tags": [
+        "둥근",
+        "두꺼운",
+        "예능",
+        "교육·정보"
+      ],
+      "sourceUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000007",
+      "downloadUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000007",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://copyright.keris.or.kr/wft/fntDwnldView?fntGrpId=GFT202408200000000000007",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "학교안심 알림장 OTF",
+          "Hakgyoansim Allimjang OTF"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-allimjang-otf/3f1f7fff56/HakgyoansimAllimjangOTF-R.otf",
+            "postScript": "HakgyoansimAllimjangOTF-R",
+            "bytes": 620084,
+            "sha256": "8bee90ddf43ba14d6c58d125145a365402ce7dbb96b91937f69c2950007d81a8"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hakgyoansim-allimjang-otf/3f1f7fff56/HakgyoansimAllimjangOTF-B.otf",
+            "postScript": "HakgyoansimAllimjangOTF-B",
+            "bytes": 734884,
+            "sha256": "ae77221aea041b4b10d10f3781eba021bf9bab3a32773a4840a6f1b1bd7a2e66"
+          }
+        ]
+      }
+    },
+    {
+      "family": "BM Euljiro 10 years later",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/bm-euljiro-10-years-later/fee6a68a73/BMEuljiro10yearslater.ttf",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "을지로10년후체",
+      "creator": "우아한형제들 · 산돌",
+      "category": "제목",
+      "mood": "칠이 벗겨진 오래된 간판 느낌",
+      "tags": [
+        "붓글씨",
+        "레트로",
+        "독특한",
+        "공포",
+        "다큐",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://www.woowahan.com/fonts",
+      "downloadUrl": "https://www.woowahan.com/fonts",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://www.woowahan.com/fonts",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "배민 을지로10년후체",
+          "BM Euljiro 10 years later"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/bm-euljiro-10-years-later/fee6a68a73/BMEuljiro10yearslater.ttf",
+            "postScript": "BMEuljiro10yearslater",
+            "bytes": 7085688,
+            "sha256": "f7dbed635efc674da7ef2c68fa0749362e7e78d1d584a21f6d0ce959cde5e79f"
+          }
+        ]
+      }
+    },
+    {
+      "family": "BM Euljiro oraeorae",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/bm-euljiro-oraeorae/a36e1e063b/BMEuljirooraeorae.ttf",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "을지로오래오래체",
+      "creator": "우아한형제들 · 산돌",
+      "category": "제목",
+      "mood": "거의 다 지워진 간판 느낌",
+      "tags": [
+        "붓글씨",
+        "독특한",
+        "공포",
+        "영화·드라마"
+      ],
+      "sourceUrl": "https://www.woowahan.com/fonts",
+      "downloadUrl": "https://www.woowahan.com/fonts",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://www.woowahan.com/fonts",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "배달의민족 을지로오래오래체",
+          "BM Euljiro oraeorae"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/bm-euljiro-oraeorae/a36e1e063b/BMEuljirooraeorae.ttf",
+            "postScript": "BMEuljirooraeorae",
+            "bytes": 5923772,
+            "sha256": "edb6393e3995fd06b82d57ca915f99043116166929aa4da1c6d830dc133b0605"
+          }
+        ]
+      }
+    },
+    {
+      "family": "BM EULJIRO",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/bm-euljiro/1e6cd04b43/BMEULJIRO.otf",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "을지로체",
+      "creator": "우아한형제들 · 산돌",
+      "category": "제목",
+      "mood": "옛날 간판의 붓글씨 느낌",
+      "tags": [
+        "두꺼운",
+        "붓글씨",
+        "레트로",
+        "예능",
+        "다큐"
+      ],
+      "sourceUrl": "https://www.woowahan.com/fonts",
+      "downloadUrl": "https://www.woowahan.com/fonts",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://www.woowahan.com/fonts",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "배달의민족 을지로체",
+          "BM EULJIRO"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/bm-euljiro/1e6cd04b43/BMEULJIRO.otf",
+            "postScript": "BMEULJIRO",
+            "bytes": 997704,
+            "sha256": "4b2f704ea8bb3a38bc4ea24ed5ad2695def434a3db5060df376a73762fee2d04"
+          }
+        ]
+      }
+    },
+    {
       "family": "Dancing Peoples",
       "faces": [
         {
@@ -302,6 +860,211 @@
             "postScript": "DancingPeoples-Regular",
             "bytes": 12166020,
             "sha256": "81b7124f4826548cc3fecacd5a41970b0938cca9097b35aa38a8777923920336"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Cafe24 Dongdong",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-dongdong/6bbd0feb37/Cafe24DongdongRegular.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "카페24 동동",
+      "creator": "카페24",
+      "category": "손글씨",
+      "mood": "또박또박 쓴 귀여운 손글씨",
+      "tags": [
+        "귀여운",
+        "감성적인",
+        "브이로그"
+      ],
+      "sourceUrl": "https://fonts.cafe24.com/",
+      "downloadUrl": "https://fonts.cafe24.com/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://fonts.cafe24.com/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "Cafe24 동동",
+          "Cafe24 Dongdong"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-dongdong/6bbd0feb37/Cafe24DongdongRegular.ttf",
+            "postScript": "Cafe24DongdongRegular",
+            "bytes": 8175088,
+            "sha256": "a5ccae1a8c108ba15535ea3b08f8f4ef63b6fc2a45848c5fa6c570d741146d8d"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Cafe24 Syongsyong",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-syongsyong/a3934dc0f0/Cafe24Syongsyong.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "카페24 숑숑",
+      "creator": "카페24",
+      "category": "손글씨",
+      "mood": "통통 튀는 장난스러운 손글씨",
+      "tags": [
+        "귀여운",
+        "장난스러운",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://fonts.cafe24.com/",
+      "downloadUrl": "https://fonts.cafe24.com/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://fonts.cafe24.com/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "카페24 숑숑",
+          "Cafe24 Syongsyong"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-syongsyong/a3934dc0f0/Cafe24Syongsyong.ttf",
+            "postScript": "Cafe24Syongsyong",
+            "bytes": 5215780,
+            "sha256": "998ce839b421fa3677bdbb6cf81277ffd842962792c66642dcfff2c787192994"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Cafe24 Ssurround",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-ssurround/45e584ec1a/Cafe24Ssurround.woff2",
+          "weight": 700,
+          "style": "normal"
+        }
+      ],
+      "displayName": "카페24 써라운드",
+      "creator": "카페24",
+      "category": "제목",
+      "mood": "부드럽게 감싸는 둥근 제목체",
+      "tags": [
+        "귀여운",
+        "둥근",
+        "두꺼운",
+        "예능",
+        "브이로그"
+      ],
+      "sourceUrl": "https://fonts.cafe24.com/",
+      "downloadUrl": "https://fonts.cafe24.com/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://fonts.cafe24.com/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "카페24 써라운드",
+          "Cafe24 Ssurround"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-ssurround/45e584ec1a/Cafe24Ssurround.ttf",
+            "postScript": "Cafe24Ssurround",
+            "bytes": 3844448,
+            "sha256": "def521fb935f84b88a01e83631171fc9beb1208075b7cbeb6017daab590b63b5"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Cafe24 Ohsquare",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-ohsquare/dacc942be5/Cafe24Ohsquare.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "카페24 아네모네",
+      "creator": "카페24",
+      "category": "제목",
+      "mood": "네모나고 단단한 제목체",
+      "tags": [
+        "두꺼운",
+        "독특한",
+        "예능",
+        "광고"
+      ],
+      "sourceUrl": "https://fonts.cafe24.com/",
+      "downloadUrl": "https://fonts.cafe24.com/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://fonts.cafe24.com/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "카페24 아네모네",
+          "Cafe24 Ohsquare"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-ohsquare/dacc942be5/Cafe24Ohsquare.ttf",
+            "postScript": "Cafe24Ohsquare",
+            "bytes": 1733404,
+            "sha256": "873eda89c8b36e3b35fa21f16c20579ed61494eb75aadb7eb1929dac60454780"
+          }
+        ]
+      }
+    },
+    {
+      "family": "Cafe24 ClassicType",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-classictype/290b234672/Cafe24ClassicType-Regular.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "카페24 클래식타입",
+      "creator": "카페24",
+      "category": "명조",
+      "mood": "굵기 대비가 큰 고전적인 명조",
+      "tags": [
+        "레트로",
+        "고급스러운",
+        "영화·드라마",
+        "광고"
+      ],
+      "sourceUrl": "https://fonts.cafe24.com/",
+      "downloadUrl": "https://fonts.cafe24.com/",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://fonts.cafe24.com/",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "카페24 클래식타입",
+          "Cafe24 ClassicType"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cafe24-classictype/290b234672/Cafe24ClassicType-Regular.ttf",
+            "postScript": "Cafe24ClassicType-Regular",
+            "bytes": 2512660,
+            "sha256": "5426948b60b7d1e68bc676065ab049ebbc20843e5bf0bc7b102247f9b8b95cfc"
           }
         ]
       }
@@ -490,6 +1253,47 @@
             "postScript": "Pretendard-Black",
             "bytes": 1559552,
             "sha256": "94628b0bcea8936b6e5c30d98d685eb9bbaffb0fe2ed255542ecc656c248e021"
+          }
+        ]
+      }
+    },
+    {
+      "family": "BM HANNA Pro",
+      "faces": [
+        {
+          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/bm-hanna-pro/79cfbc4188/BMHANNAPro.ttf",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "displayName": "한나체 Pro",
+      "creator": "우아한형제들 · 산돌",
+      "category": "제목",
+      "mood": "아크릴 간판 같은 복고풍 제목체",
+      "tags": [
+        "두꺼운",
+        "레트로",
+        "예능",
+        "광고"
+      ],
+      "sourceUrl": "https://www.woowahan.com/fonts",
+      "downloadUrl": "https://www.woowahan.com/fonts",
+      "licenseType": "OFL-1.1",
+      "licenseUrl": "https://www.woowahan.com/fonts",
+      "checkedAt": "2026-12-16",
+      "createdAt": "2026-12-16",
+      "install": {
+        "names": [
+          "배달의민족 한나체 Pro",
+          "BM HANNA Pro"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/bm-hanna-pro/79cfbc4188/BMHANNAPro.ttf",
+            "postScript": "BMHANNAPro",
+            "bytes": 1063060,
+            "sha256": "46dd67f836604840fe5abf9695d7982f396406260465fc225136ea23bed18e0a"
           }
         ]
       }
