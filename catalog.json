@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 1797486437669,
-  "publishedAt": "2026-12-17T05:47:17.000Z",
+  "catalogVersion": 1797490746103,
+  "publishedAt": "2026-12-17T06:59:06.000Z",
   "fonts": [
     {
       "family": "Galmuri11",
@@ -4274,37 +4274,6 @@
       }
     },
     {
-      "family": "HSBomBaram3.0",
-      "faces": [
-        {
-          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hsbombaram3-0/24c76fa4a3/HSBomBaram3.0Thin.otf",
-          "weight": 100,
-          "style": "normal"
-        },
-        {
-          "src": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/hsbombaram3-0/24c76fa4a3/HSBomBaram3.0Regular.otf",
-          "weight": 400,
-          "style": "normal"
-        }
-      ],
-      "displayName": "HS봄바람체 3.0",
-      "creator": "토끼네활자공장",
-      "category": "손글씨",
-      "mood": "봄바람처럼 가벼운 붓맛",
-      "tags": [
-        "붓글씨",
-        "감성적인",
-        "독특한",
-        "영화·드라마"
-      ],
-      "sourceUrl": "https://blog.naver.com/hp0/222110675133",
-      "downloadUrl": "https://blog.naver.com/hp0/222110675133",
-      "licenseType": "FREE",
-      "licenseUrl": "https://blog.naver.com/hp0/222110675133",
-      "checkedAt": "2026-12-17",
-      "createdAt": "2026-12-16"
-    },
-    {
       "family": "Maplestory",
       "faces": [
         {
@@ -4333,7 +4302,33 @@
       "licenseType": "FREE",
       "licenseUrl": "https://brand.nexon.com/ci-brand-guidelines/typeface",
       "checkedAt": "2026-12-17",
-      "createdAt": "2026-12-16"
+      "createdAt": "2026-12-16",
+      "terms": {
+        "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/maplestory/e226b54951/LICENSE.txt",
+        "modify": false,
+        "resale": false
+      },
+      "install": {
+        "names": [
+          "메이플스토리 OTF",
+          "Maplestory OTF"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/maplestory/e226b54951/MaplestoryOTFLight.otf",
+            "postScript": "MaplestoryOTFLight",
+            "bytes": 676916,
+            "sha256": "0a10e5e4c5f4ab03e86d53aed2c363a472e30aba87c412955ce5a8ce8a161e87"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/maplestory/e226b54951/MaplestoryOTFBold.otf",
+            "postScript": "MaplestoryOTFBold",
+            "bytes": 698184,
+            "sha256": "b1eb822fec7963a34689bf6381e4c4bf0fcfde1ad5c90125d800345cbcfd9ced"
+          }
+        ]
+      }
     },
     {
       "family": "NoonnuBasicGothic",
@@ -4358,7 +4353,26 @@
       "licenseType": "FREE",
       "licenseUrl": "https://noonnu.cc/font_page/1496",
       "checkedAt": "2026-12-17",
-      "createdAt": "2026-12-16"
+      "createdAt": "2026-12-16",
+      "terms": {
+        "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/noonnubasicgothic/04235f7fcb/LICENSE.txt",
+        "modify": true,
+        "resale": false
+      },
+      "install": {
+        "names": [
+          "눈누 기초고딕 Regular"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/noonnubasicgothic/04235f7fcb/NoonnuBasicGothicRegular.otf",
+            "postScript": "NoonnuBasicGothicRegular",
+            "bytes": 406816,
+            "sha256": "02bffb4ea93faf73a9db29fd8082c581f85de2b5cae557a06f1c7aa459fb14a6"
+          }
+        ]
+      }
     },
     {
       "family": "DOSSaemmul",
@@ -4383,7 +4397,26 @@
       "licenseType": "FREE",
       "licenseUrl": "https://github.com/hurss/fonts",
       "checkedAt": "2026-12-17",
-      "createdAt": "2026-12-16"
+      "createdAt": "2026-12-16",
+      "terms": {
+        "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/dossaemmul/b5127e1d32/LICENSE.txt",
+        "modify": true,
+        "resale": true
+      },
+      "install": {
+        "names": [
+          "DOSSaemmul"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/dossaemmul/b5127e1d32/DOSSaemmul.ttf",
+            "postScript": "DOSSaemmul",
+            "bytes": 8515428,
+            "sha256": "90110b96f985a91d5cfc7d94efdcfb726dd11d746a949c27b917bb858b946ef9"
+          }
+        ]
+      }
     },
     {
       "family": "DOSIyagi",
@@ -4409,7 +4442,26 @@
       "licenseType": "FREE",
       "licenseUrl": "https://github.com/hurss/fonts",
       "checkedAt": "2026-12-17",
-      "createdAt": "2026-12-16"
+      "createdAt": "2026-12-16",
+      "terms": {
+        "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/dosiyagi/3ee64a9e81/LICENSE.txt",
+        "modify": true,
+        "resale": true
+      },
+      "install": {
+        "names": [
+          "DOSIyagiBoldface"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/dosiyagi/3ee64a9e81/DOSIyagiMedium.ttf",
+            "postScript": "DOSIyagiMedium",
+            "bytes": 3333456,
+            "sha256": "5548a69b50b9396b0d9c8141667ea8b8208ed61071aa9756e02a4e0f0d5c26f4"
+          }
+        ]
+      }
     },
     {
       "family": "DungGeunMo",
@@ -4435,7 +4487,27 @@
       "licenseType": "FREE",
       "licenseUrl": "https://cactus.tistory.com/193",
       "checkedAt": "2026-12-17",
-      "createdAt": "2026-12-16"
+      "createdAt": "2026-12-16",
+      "terms": {
+        "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/dunggeunmo/1b1f430cc6/LICENSE.txt",
+        "modify": true,
+        "resale": true
+      },
+      "install": {
+        "names": [
+          "둥근모꼴",
+          "DungGeunMo"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/dunggeunmo/1b1f430cc6/DungGeunMo.otf",
+            "postScript": "DungGeunMo",
+            "bytes": 1874100,
+            "sha256": "b88f38b987cf696f7491fbebfefba6cb135da4e6e7280395a87497708291c9b2"
+          }
+        ]
+      }
     },
     {
       "family": "BSMSmileLasik",
@@ -4461,7 +4533,27 @@
       "licenseType": "FREE",
       "licenseUrl": "https://www.oklasik.com/font",
       "checkedAt": "2026-12-17",
-      "createdAt": "2026-12-16"
+      "createdAt": "2026-12-16",
+      "terms": {
+        "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/bsmsmilelasik/69e7d6ecf5/LICENSE.txt",
+        "modify": true,
+        "resale": false
+      },
+      "install": {
+        "names": [
+          "밝은성모 스마일라식체",
+          "BSM Smile Lasik"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/bsmsmilelasik/69e7d6ecf5/BSMSmileLasik-Regular.otf",
+            "postScript": "BSMSmileLasik-Regular",
+            "bytes": 1390544,
+            "sha256": "996c1eb519901f66f2f6314e5bc727822b1808fcb3998f57f905f06595fcbaa8"
+          }
+        ]
+      }
     },
     {
       "family": "MuseumClassic",
@@ -4497,7 +4589,39 @@
       "licenseType": "FREE",
       "licenseUrl": "https://www.nmf.or.kr/agency/sub/20181024100034469100_contents.do",
       "checkedAt": "2026-12-17",
-      "createdAt": "2026-12-16"
+      "createdAt": "2026-12-16",
+      "terms": {
+        "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/museumclassic/dfebf3fcd5/LICENSE.txt",
+        "modify": false,
+        "resale": false
+      },
+      "install": {
+        "names": [
+          "국립박물관문화재단클래식",
+          "MuseumClassic"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/museumclassic/dfebf3fcd5/MuseumClassicLight.otf",
+            "postScript": "MuseumClassicLight",
+            "bytes": 2776848,
+            "sha256": "a01883669495fe9b2ded190163cac1b5ce6b2a790f09d1ced344fb2d391233e2"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/museumclassic/dfebf3fcd5/MuseumClassicMedium.otf",
+            "postScript": "MuseumClassicMedium",
+            "bytes": 3068412,
+            "sha256": "7c542b24a4ca45ddc1341b269364210721eeedd6f4985d100e7a569741bda4cd"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/museumclassic/dfebf3fcd5/MuseumClassicBold.otf",
+            "postScript": "MuseumClassicBold",
+            "bytes": 2884472,
+            "sha256": "294da1196f8bc65dc4875cdb3ff5c62d0fb4b997d9880ca9506dd3bed48f0b7d"
+          }
+        ]
+      }
     },
     {
       "family": "KIMM",
@@ -4528,7 +4652,36 @@
       "licenseType": "FREE",
       "licenseUrl": "https://www.kimm.re.kr/webfont",
       "checkedAt": "2026-12-17",
-      "createdAt": "2026-12-16"
+      "createdAt": "2026-12-16",
+      "terms": {
+        "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/kimm/3c1b7a44ee/LICENSE.txt",
+        "modify": true,
+        "resale": true,
+        "credit": "본 저작물은 '한국기계연구원'에서 '2022년' 작성하여 공공누리 제1유형으로 개방한 '한국기계연구원 서체'를 이용하였으며, 해당 저작물은 '한국기계연구원, www.kimm.re.kr/webfont'에서 무료로 다운받으실 수 있습니다."
+      },
+      "install": {
+        "names": [
+          "한국기계연구원_Light",
+          "한국기계연구원_Bold",
+          "KIMM_Light",
+          "KIMM_Bold"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/kimm/3c1b7a44ee/KIMMLight.ttf",
+            "postScript": "KIMMLight",
+            "bytes": 937312,
+            "sha256": "99d8b567468b7e1e382a0399a039bcb1a43ed34567d07164a0247f5b9b17e287"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/kimm/3c1b7a44ee/KIMMBold.ttf",
+            "postScript": "KIMMBold",
+            "bytes": 923876,
+            "sha256": "06780f55cb8266e931ce99d78323213cf26ac46cfa9773b7bb5b5e2f2d5c596e"
+          }
+        ]
+      }
     },
     {
       "family": "SumunjangTitle",
@@ -4554,7 +4707,28 @@
       "licenseType": "FREE",
       "licenseUrl": "https://gongu.copyright.or.kr/gongu/wrt/wrt/view.do?wrtSn=13382191&menuNo=200023",
       "checkedAt": "2026-12-17",
-      "createdAt": "2026-12-16"
+      "createdAt": "2026-12-16",
+      "terms": {
+        "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/sumunjangtitle/bc2f49aeb1/LICENSE.txt",
+        "modify": true,
+        "resale": true,
+        "credit": "본 저작물은 '국가유산진흥원'에서 작성하여 공공누리 제1유형으로 개방한 '경복궁 수문장 제목체'를 이용하였으며, 해당 저작물은 '공유마당, gongu.copyright.or.kr'에서 무료로 다운받으실 수 있습니다."
+      },
+      "install": {
+        "names": [
+          "경복궁수문장_제목L",
+          "Sumunjang_TitleL"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/sumunjangtitle/bc2f49aeb1/Sumunjang_TitleL.ttf",
+            "postScript": "Sumunjang_TitleL",
+            "bytes": 2599528,
+            "sha256": "ee46fe58712063b707cad9e063647e1c05bd818d96d9c050a5a9b537396e4ba4"
+          }
+        ]
+      }
     },
     {
       "family": "S-CoreDream",
@@ -4620,7 +4794,75 @@
       "licenseType": "FREE",
       "licenseUrl": "https://s-core.co.kr/company/font2/",
       "checkedAt": "2026-12-17",
-      "createdAt": "2026-12-16"
+      "createdAt": "2026-12-16",
+      "terms": {
+        "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/s-coredream/a156dc546a/LICENSE.txt",
+        "modify": false,
+        "resale": false
+      },
+      "install": {
+        "names": [
+          "에스코어 드림",
+          "S-Core Dream"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/s-coredream/a156dc546a/S-CoreDream-1Thin.otf",
+            "postScript": "S-CoreDream-1Thin",
+            "bytes": 736140,
+            "sha256": "18d3433b9be7440e2f1e174e3414bc2f53d818cd76af46a2a35f3f5aea8a3ebf"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/s-coredream/a156dc546a/S-CoreDream-2ExtraLight.otf",
+            "postScript": "S-CoreDream-2ExtraLight",
+            "bytes": 734208,
+            "sha256": "8b492f0324dea025488b7401cf23d8ffdc4ceacce8eb1471b522713d9fb194ef"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/s-coredream/a156dc546a/S-CoreDream-3Light.otf",
+            "postScript": "S-CoreDream-3Light",
+            "bytes": 732548,
+            "sha256": "d52a875b65a8d55e3efef4664379cf4c2765b2949e84d1861d41008e65ccf3aa"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/s-coredream/a156dc546a/S-CoreDream-4Regular.otf",
+            "postScript": "S-CoreDream-4Regular",
+            "bytes": 729724,
+            "sha256": "1dc288e8cfdf96eb083c0b016fb5f107bc83208e748b6a61422404b9e42a95a4"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/s-coredream/a156dc546a/S-CoreDream-5Medium.otf",
+            "postScript": "S-CoreDream-5Medium",
+            "bytes": 732032,
+            "sha256": "ab29b870fcd8351cd19f683c2407de2938a1b663440ca1ac82d3c02fc3736b79"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/s-coredream/a156dc546a/S-CoreDream-6Bold.otf",
+            "postScript": "S-CoreDream-6Bold",
+            "bytes": 743480,
+            "sha256": "7dd3e0240002feedd37d0f33033a44e17b1ab11f84a93acf8482184adc33aa1a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/s-coredream/a156dc546a/S-CoreDream-7ExtraBold.otf",
+            "postScript": "S-CoreDream-7ExtraBold",
+            "bytes": 743744,
+            "sha256": "c11785ddadc4c415fea6737f5986b051bdfd815d4e33747d47000e4bed799f0f"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/s-coredream/a156dc546a/S-CoreDream-8Heavy.otf",
+            "postScript": "S-CoreDream-8Heavy",
+            "bytes": 743788,
+            "sha256": "0e9fea8be9d6abcc012738befb967c3b26e1ea02da41189322e69e958cf862e2"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/s-coredream/a156dc546a/S-CoreDream-9Black.otf",
+            "postScript": "S-CoreDream-9Black",
+            "bytes": 742664,
+            "sha256": "5c246f2a17dd1eca7ecebcae1d180e8c27108533c4ad098702904bea5aee331a"
+          }
+        ]
+      }
     },
     {
       "family": "Jalnan",
@@ -4646,7 +4888,28 @@
       "licenseType": "FREE",
       "licenseUrl": "https://gccompany.co.kr/font",
       "checkedAt": "2026-12-17",
-      "createdAt": "2026-12-16"
+      "createdAt": "2026-12-16",
+      "terms": {
+        "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/jalnan/b8162424e0/LICENSE.txt",
+        "modify": false,
+        "resale": false,
+        "caution": "로고에 쓸 수 있지만 상표로 등록할 수는 없습니다."
+      },
+      "install": {
+        "names": [
+          "여기어때 잘난체 2",
+          "Jalnan 2"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/jalnan/b8162424e0/Jalnan2.otf",
+            "postScript": "Jalnan2",
+            "bytes": 2760076,
+            "sha256": "fbb5e40dce9602bc1bc4aa48d930a0ece789fe12f0e473a41e95b73b69e81e62"
+          }
+        ]
+      }
     },
     {
       "family": "CookieRun",
@@ -4682,7 +4945,39 @@
       "licenseType": "FREE",
       "licenseUrl": "https://www.cookierunfont.com/#section7",
       "checkedAt": "2026-12-17",
-      "createdAt": "2026-12-16"
+      "createdAt": "2026-12-16",
+      "terms": {
+        "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cookierun/f2741ff2f8/LICENSE.txt",
+        "modify": false,
+        "resale": false,
+        "caution": "게임 업계에서는 쓸 수 없습니다. 쿠키런 딩벳 10자는 상업적으로 쓸 수 없습니다."
+      },
+      "install": {
+        "names": [
+          "CookieRunOTF"
+        ],
+        "variable": false,
+        "files": [
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cookierun/f2741ff2f8/CookieRunOTF-Regular.otf",
+            "postScript": "CookieRunOTF-Regular",
+            "bytes": 948700,
+            "sha256": "03f65b0554918732d843c72e7b45658f9cca9e89379df9eb0ec2b1ae22cb1aa4"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cookierun/f2741ff2f8/CookieRunOTF-Bold.otf",
+            "postScript": "CookieRunOTF-Bold",
+            "bytes": 978824,
+            "sha256": "40d69b9a50a83c61432a2e60735635e55354046d9210d327d2e31c3cdf89725a"
+          },
+          {
+            "url": "https://raw.githubusercontent.com/hosuproduction-netizen/catalogJson/main/fonts/cookierun/f2741ff2f8/CookieRunOTF-Black.otf",
+            "postScript": "CookieRunOTF-Black",
+            "bytes": 929740,
+            "sha256": "81daedeaea218e861bedef7b1ef2be7185c63523e32b111438e0260f54788462"
+          }
+        ]
+      }
     }
   ]
 }
